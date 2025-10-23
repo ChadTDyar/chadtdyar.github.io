@@ -1,2590 +1,542 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chad T Dyar - Author, Strategist & Creative Systems Thinker</title>
-    <meta name="description" content="Where systems meet story, and performance becomes personal.">
-    <meta name="author" content="Chad T Dyar">
-    <meta name="keywords" content="coaching, performance, enablement, leadership, author, strategist">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    
-    <!-- PWA Manifest -->
-    <link rel="manifest" href="/manifest.json">
-    <meta name="theme-color" content="#0A1628">
-    
-    <!-- Open Graph / Twitter -->
-    <meta property="og:title" content="Chad T Dyar - Author, Strategist & Creative Systems Thinker">
-    <meta property="og:description" content="Where systems meet story, and performance becomes personal.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://chadtdyar.github.io">
-    <meta property="og:image" content="https://res.cloudinary.com/dwvn18ge3/image/upload/v1748048037/og-image.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@chadtdyar">
-    <meta name="twitter:creator" content="@chadtdyar">
-    
-    <!-- Preconnect to external domains -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://res.cloudinary.com">
-    <link rel="preconnect" href="https://chad-t-dyar.ck.page">
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&family=Playfair+Display:wght@400;700;800&display=swap" rel="stylesheet">
-    
-    <style>
-        /* CSS Variables */
-        :root {
-            --navy: #0A1628;
-            --graphite: #1A1D29;
-            --charcoal: #2D3748;
-            --slate: #4A5568;
-            --silver: #C0C7D6;
-            --silver-light: #E2E8F0;
-            --silver-dark: #94A3B8;
-            --white: #FFFFFF;
-            --cyan: #00D9FF;
-            --magenta: #FF0080;
-            --purple: #8B5FBF;
-            --purple-light: #A78BFA;
-            --purple-dark: #6B46C1;
-            --gold: #FFD700;
-            --gold-light: #FFEA80;
-            --gold-warm: #FFA500;
-            --emerald: #10B981;
-            --warm-gray: #F7F8FC;
-            --warm-white: #FDFDFD;
-            
-            --gradient-primary: linear-gradient(135deg, var(--navy) 0%, var(--graphite) 100%);
-            --gradient-accent: linear-gradient(135deg, var(--purple) 0%, var(--silver) 100%);
-            --gradient-gold: linear-gradient(135deg, var(--gold) 0%, var(--gold-warm) 100%);
-            
-            --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
-            --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.08);
-            --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.1);
-            --shadow-elegant: 0 8px 32px rgba(0, 0, 0, 0.1);
-            --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.12);
-            --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.15);
-            --shadow-glow: 0 0 30px rgba(139, 95, 191, 0.3);
-            
-            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            --transition-slow: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-            --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-            
-            --border-radius: 16px;
-            --border-radius-sm: 8px;
-            --border-radius-lg: 24px;
-            --container-width: 1400px;
-            --header-height: 84px;
-        }
-        
-        /* Base Styles */
-        *, *::before, *::after {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        html {
-            scroll-behavior: smooth;
-            font-size: 16px;
-        }
-        
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.75;
-            color: var(--charcoal);
-            background: var(--warm-white);
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-            font-weight: 400;
-            font-size: 1.1rem;
-        }
-        
-        /* Skip link */
-        .skip-link {
-            position: absolute;
-            left: -9999px;
-            background: var(--navy);
-            color: var(--white);
-            padding: 0.5rem 1rem;
-            text-decoration: none;
-            z-index: 999999;
-        }
-        
-        .skip-link:focus {
-            left: 50%;
-            transform: translateX(-50%);
-            top: 10px;
-        }
-        
-        /* Focus styles */
-        :focus-visible {
-            outline: 3px solid var(--cyan);
-            outline-offset: 2px;
-        }
-        
-        /* Loading Animation */
-        .loading {
-            display: inline-block;
-            width: 20px;
-            height: 20px;
-            border: 3px solid rgba(255,255,255,.3);
-            border-radius: 50%;
-            border-top-color: var(--cyan);
-            animation: spin 1s ease-in-out infinite;
-        }
-        
-        @keyframes spin {
-            to { transform: rotate(360deg); }
-        }
-        
-        /* Fade-in Animation */
-        .fade-in {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: var(--transition-slow);
-        }
-        
-        .fade-in.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        
-        /* Header */
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            background: rgba(0, 0, 0, 0.95);
-            backdrop-filter: blur(20px);
-            z-index: 1000;
-            height: var(--header-height);
-            transition: var(--transition);
-        }
-        
-        header.scrolled {
-            background: rgba(0, 0, 0, 0.98);
-            box-shadow: var(--shadow-md);
-        }
-        
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            height: 100%;
-            padding: 0 2rem;
-            max-width: var(--container-width);
-            margin: 0 auto;
-        }
-        
-        .logo {
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: var(--white);
-            text-decoration: none;
-            font-family: 'Playfair Display', serif;
-            transition: var(--transition);
-        }
-        
-        .logo:hover {
-            color: var(--gold);
-        }
-        
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 2rem;
-            align-items: center;
-        }
-        
-        .nav-links a {
-            color: var(--white);
-            text-decoration: none;
-            font-weight: 500;
-            transition: var(--transition);
-            position: relative;
-        }
-        
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: -4px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--gold);
-            transition: var(--transition);
-        }
-        
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-        
-        /* Mobile menu */
-        .mobile-menu {
-            display: none;
-            flex-direction: column;
-            cursor: pointer;
-            gap: 4px;
-            z-index: 1001;
-            padding: 0.5rem;
-            background: none;
-            border: none;
-        }
-        
-        .mobile-menu span {
-            width: 28px;
-            height: 3px;
-            background: var(--white);
-            transition: var(--transition);
-            border-radius: 2px;
-        }
-        
-        .mobile-menu.active span:nth-child(1) {
-            transform: rotate(45deg) translate(6px, 6px);
-        }
-        
-        .mobile-menu.active span:nth-child(2) {
-            opacity: 0;
-        }
-        
-        .mobile-menu.active span:nth-child(3) {
-            transform: rotate(-45deg) translate(8px, -8px);
-        }
-        
-        .mobile-nav {
-            display: none;
-            position: fixed;
-            top: var(--header-height);
-            left: 0;
-            right: 0;
-            background: rgba(255, 255, 255, 0.98);
-            backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-            padding: 2rem;
-            z-index: 999;
-            transform: translateY(-100%);
-            transition: var(--transition);
-            box-shadow: var(--shadow-md);
-        }
-        
-        .mobile-nav.active {
-            display: block;
-            transform: translateY(0);
-        }
-        
-        .mobile-nav ul {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-            align-items: center;
-        }
-        
-        .mobile-nav a {
-            color: var(--charcoal);
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1.2rem;
-            transition: var(--transition);
-        }
-        
-        .mobile-nav a:hover {
-            color: var(--purple);
-        }
-        
-        /* Progress Bar */
-        .progress-bar {
-            position: fixed;
-            top: var(--header-height);
-            left: 0;
-            width: 0%;
-            height: 3px;
-            background: var(--gradient-accent);
-            z-index: 999;
-            transition: width 0.3s ease;
-        }
-        
-        /* Main content */
-        main {
-            margin-top: var(--header-height);
-        }
-        
-        .container {
-            max-width: var(--container-width);
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-        
-        section {
-            padding: 8rem 0;
-            position: relative;
-        }
-        
-        section:not(.hero):not(.chalkboard-section):not(.coaching):not(.blog) {
-            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-        }
-        
-        /* Hero Section */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
-            color: var(--white);
-            position: relative;
-            overflow: hidden;
-            border-bottom: 4px solid var(--gold);
-        }
-        
-        .hero::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(ellipse at 25% 50%, rgba(255, 215, 0, 0.15) 0%, transparent 60%),
-                        radial-gradient(ellipse at 75% 25%, rgba(255, 215, 0, 0.12) 0%, transparent 60%),
-                        radial-gradient(ellipse at 50% 80%, rgba(255, 255, 255, 0.08) 0%, transparent 60%);
-            pointer-events: none;
-            animation: spotlightFloat 20s ease-in-out infinite;
-        }
-        
-        .hero::after {
-            content: '';
-            position: absolute;
-            top: 2rem;
-            left: 2rem;
-            right: 2rem;
-            bottom: 2rem;
-            border: 2px solid var(--gold);
-            border-radius: var(--border-radius-lg);
-            pointer-events: none;
-            opacity: 0.6;
-        }
-        
-        @keyframes spotlightFloat {
-            0%, 100% { transform: translateY(0px) rotate(0deg); }
-            33% { transform: translateY(-10px) rotate(1deg); }
-            66% { transform: translateY(5px) rotate(-0.5deg); }
-        }
-        
-        .hero-content {
-            position: relative;
-            z-index: 2;
-            max-width: 1000px;
-            animation: heroFadeIn 1.2s ease-out;
-            text-align: center;
-            margin: 0 auto;
-        }
-        
-        .hero-content::before {
-            content: "✦ ✦ ✦ PRESENTING ✦ ✦ ✦";
-            display: block;
-            color: var(--gold);
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            font-weight: 700;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            margin-bottom: 1.5rem;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
-        }
-        
-        @keyframes heroFadeIn {
-            from { opacity: 0; transform: translateY(30px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        .gradient-text {
-            font-size: clamp(2.5rem, 8vw, 5rem);
-            font-weight: 400;
-            font-family: 'Crimson Text', serif;
-            color: var(--gold-light);
-            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
-            animation: titleGlow 4s ease-in-out infinite alternate;
-            margin-bottom: 1rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            line-height: 1.1;
-        }
-        
-        @keyframes titleGlow {
-            from { filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.3)); }
-            to { filter: drop-shadow(0 0 25px rgba(255, 215, 0, 0.5)); }
-        }
-        
-        .hero-subtitle {
-            font-size: clamp(1.2rem, 3vw, 1.8rem);
-            font-weight: 400;
-            opacity: 0.95;
-            margin-bottom: 2rem;
-            max-width: 700px;
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            color: var(--gold);
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .hero-subtitle::before { content: "~ "; font-size: 1.5em; }
-        .hero-subtitle::after { content: " ~"; font-size: 1.5em; }
-        
-        .hero-description {
-            font-size: clamp(1.1rem, 2vw, 1.3rem);
-            opacity: 0.9;
-            margin-bottom: 4rem;
-            max-width: 600px;
-            line-height: 1.8;
-            margin-left: auto;
-            margin-right: auto;
-            background: rgba(0, 0, 0, 0.4);
-            padding: 2.5rem;
-            border-radius: var(--border-radius-lg);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(20px);
-        }
-        
-        .cta-buttons {
-            display: flex;
-            gap: 2rem;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 2rem;
-        }
-        
-        .cta-buttons::after {
-            content: "✦ ✦ ✦";
-            display: block;
-            width: 100%;
-            text-align: center;
-            color: var(--gold);
-            font-size: 1.2rem;
-            letter-spacing: 1rem;
-            margin-top: 2rem;
-            opacity: 0.7;
-        }
-        
-        /* Button styles */
-        .btn {
-            padding: 1.2rem 2.5rem;
-            border: none;
-            border-radius: var(--border-radius);
-            font-size: 1.1rem;
-            font-weight: 600;
-            text-decoration: none;
-            cursor: pointer;
-            transition: var(--transition);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.7rem;
-            position: relative;
-            overflow: hidden;
-            text-align: center;
-            box-shadow: var(--shadow-card);
-            font-family: 'Inter', sans-serif;
-            letter-spacing: 0.02em;
-        }
-        
-        .btn::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
-            transform: translateX(-100%);
-            transition: var(--transition);
-        }
-        
-        .btn:hover::before {
-            transform: translateX(100%);
-        }
-        
-        .btn-primary {
-            background: var(--gradient-gold);
-            color: var(--navy);
-            box-shadow: var(--shadow-elegant);
-            font-family: 'Playfair Display', serif;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-        
-        .btn-primary:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4);
-            background: linear-gradient(135deg, var(--gold-warm) 0%, var(--gold) 100%);
-        }
-        
-        .btn-secondary {
-            background: transparent;
-            color: var(--white);
-            border: 2px solid rgba(255, 255, 255, 0.3);
-            backdrop-filter: blur(10px);
-        }
-        
-        .btn-secondary:hover {
-            background: rgba(255, 255, 255, 0.1);
-            border-color: var(--cyan);
-            transform: translateY(-2px);
-        }
-        
-        .btn-chalk {
-            background: var(--gold);
-            color: var(--navy);
-            border: none;
-            padding: 1.2rem 2.5rem;
-            border-radius: var(--border-radius);
-            font-weight: 600;
-            font-family: 'Inter', sans-serif;
-            cursor: pointer;
-            transition: var(--transition);
-            letter-spacing: 0.02em;
-            box-shadow: var(--shadow-card);
-        }
-        
-        .btn-chalk:hover {
-            background: var(--gold-warm);
-            transform: translateY(-3px);
-            box-shadow: var(--shadow-glow);
-        }
-        
-        /* Section headers */
-        .section-header {
-            text-align: center;
-            margin-bottom: 5rem;
-            position: relative;
-        }
-        
-        .playbill-label {
-            display: inline-block;
-            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
-            color: var(--gold);
-            padding: 0.5rem 2rem;
-            border: 2px solid var(--gold);
-            border-radius: 30px;
-            font-family: 'Playfair Display', serif;
-            font-weight: 700;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.15em;
-            margin-bottom: 2rem;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-        }
-        
-        .section-title {
-            font-size: clamp(2rem, 5vw, 3rem);
-            color: var(--navy);
-            margin-bottom: 1.5rem;
-            position: relative;
-            font-weight: 600;
-            font-family: 'Crimson Text', serif;
-            line-height: 1.2;
-        }
-        
-        .section-title::after {
-            content: '';
-            position: absolute;
-            bottom: -15px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 80px;
-            height: 4px;
-            background: var(--gradient-accent);
-            border-radius: 2px;
-            box-shadow: 0 2px 8px rgba(139, 95, 191, 0.3);
-        }
-        
-        .section-subtitle {
-            font-size: clamp(1rem, 2vw, 1.2rem);
-            color: var(--slate);
-            max-width: 700px;
-            margin: 0 auto;
-            line-height: 1.7;
-        }
-        
-        /* About section */
-        .about {
-            background: linear-gradient(135deg, var(--warm-gray) 0%, var(--warm-white) 100%);
-        }
-        
-        .about-content {
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            gap: 4rem;
-            align-items: center;
-        }
-        
-        .about-text {
-            font-size: 1.2rem;
-            line-height: 1.8;
-            color: var(--charcoal);
-        }
-        
-        .about-text p {
-            margin-bottom: 3rem;
-        }
-        
-        .about-text p:first-child {
-            font-size: 1.4rem;
-            color: var(--navy);
-            font-weight: 600;
-            font-family: 'Crimson Text', serif;
-            line-height: 1.6;
-        }
-        
-        .about-image-container {
-            position: relative;
-            text-align: center;
-        }
-        
-        .about-image {
-            width: 280px;
-            height: 280px;
-            border-radius: 50%;
-            box-shadow: var(--shadow-lg);
-            transition: var(--transition-slow);
-            border: 6px solid var(--white);
-            object-fit: cover;
-        }
-        
-        .about-image:hover {
-            transform: scale(1.05) rotate(5deg);
-            box-shadow: var(--shadow-glow);
-        }
-        
-        /* Books section */
-        .books {
-            background: var(--white);
-        }
-        
-        .books-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-            gap: 3rem;
-            margin-top: 4rem;
-        }
-        
-        .book-card {
-            background: var(--white);
-            border-radius: var(--border-radius-lg);
-            padding: 3rem;
-            box-shadow: var(--shadow-card);
-            transition: var(--transition-slow);
-            border: 1px solid rgba(0, 0, 0, 0.03);
-            position: relative;
-            overflow: hidden;
-            cursor: pointer;
-            text-align: center;
-        }
-        
-        .book-card::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(135deg, transparent, rgba(139, 95, 191, 0.03), transparent);
-            transform: translateX(-100%);
-            transition: var(--transition-slow);
-        }
-        
-        .book-card:hover::before {
-            transform: translateX(100%);
-        }
-        
-        .book-card:hover {
-            transform: translateY(-20px) scale(1.02);
-            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
-            border-color: rgba(139, 95, 191, 0.1);
-        }
-        
-        .book-cover-image, .book-image-placeholder {
-            width: 200px;
-            height: 280px;
-            border-radius: var(--border-radius-sm);
-            margin: 0 auto 1.5rem;
-            box-shadow: var(--shadow-md);
-            transition: var(--transition);
-            object-fit: cover;
-            display: block;
-        }
-        
-        .book-image-placeholder {
-            background: var(--gradient-accent);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--white);
-            font-size: 3rem;
-        }
-        
-        .book-cover-image:hover, .book-image-placeholder:hover {
-            transform: scale(1.05) rotateY(10deg);
-        }
-        
-        .book-genre {
-            display: inline-block;
-            background: var(--gradient-accent);
-            color: var(--white);
-            padding: 0.5rem 1.2rem;
-            border-radius: 30px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 1.5rem;
-        }
-        
-        .book-title {
-            font-size: 1.4rem;
-            color: var(--navy);
-            margin-bottom: 1.5rem;
-            font-weight: 700;
-            font-family: 'Playfair Display', serif;
-            line-height: 1.3;
-        }
-        
-        .book-description {
-            color: var(--slate);
-            line-height: 1.7;
-            margin-bottom: 2.5rem;
-            font-size: 1rem;
-        }
-        
-        /* Coaching Section */
-        .coaching {
-            background: linear-gradient(135deg, var(--navy) 0%, var(--charcoal) 100%);
-            color: var(--white);
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .coaching::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(ellipse at 50% 50%, rgba(0, 217, 255, 0.1) 0%, transparent 70%),
-                        radial-gradient(ellipse at 70% 30%, rgba(255, 255, 255, 0.05) 0%, transparent 70%);
-            pointer-events: none;
-        }
-        
-        .coaching .container {
-            position: relative;
-            z-index: 2;
-        }
-        
-        .coaching .section-title {
-            color: var(--white);
-        }
-        
-        .coaching .section-subtitle {
-            color: rgba(255, 255, 255, 0.85);
-        }
-        
-        .coaching-modules {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 3rem;
-            margin-top: 4rem;
-        }
-        
-        .module-card {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(20px);
-            border-radius: var(--border-radius-lg);
-            padding: 3rem;
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            transition: var(--transition-slow);
-            position: relative;
-            overflow: hidden;
-            text-align: center;
-        }
-        
-        .module-card:hover {
-            background: rgba(255, 255, 255, 0.15);
-            transform: translateY(-12px);
-            border-color: var(--purple-light);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
-        }
-        
-        .module-icon {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            display: block;
-        }
-        
-        .module-title {
-            font-size: 1.4rem;
-            margin-bottom: 1rem;
-            font-family: 'Playfair Display', serif;
-            font-weight: 700;
-        }
-        
-        .module-description {
-            opacity: 0.9;
-            line-height: 1.7;
-            margin-bottom: 2rem;
-            font-size: 1rem;
-        }
-        
-        .module-features {
-            list-style: none;
-            margin-bottom: 2rem;
-            text-align: left;
-        }
-        
-        .module-features li::before {
-            content: "✓";
-            color: var(--purple-light);
-            font-weight: bold;
-            margin-right: 0.5rem;
-        }
-        
-        /* Newsletter Form */
-        .newsletter-form {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(15px);
-            border-radius: var(--border-radius-lg);
-            padding: 3rem;
-            margin-top: 4rem;
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            text-align: center;
-        }
-        
-        .newsletter-form h3 {
-            margin-bottom: 1rem;
-            font-size: 1.8rem;
-        }
-        
-        .newsletter-form p {
-            margin-bottom: 2rem;
-            opacity: 0.9;
-        }
-        
-        .form-group {
-            display: flex;
-            gap: 1.5rem;
-            margin-bottom: 1.5rem;
-            max-width: 500px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .form-group input {
-            flex: 1;
-            padding: 1.2rem;
-            border: 2px solid rgba(255, 255, 255, 0.2);
-            border-radius: var(--border-radius);
-            background: rgba(255, 255, 255, 0.1);
-            color: var(--white);
-            font-size: 1.1rem;
-            transition: var(--transition);
-        }
-        
-        .form-group input::placeholder {
-            color: rgba(255, 255, 255, 0.6);
-        }
-        
-        .form-group input:focus {
-            outline: none;
-            border-color: var(--cyan);
-            background: rgba(255, 255, 255, 0.15);
-            box-shadow: 0 0 0 3px rgba(0, 217, 255, 0.2);
-        }
-        
-        /* Quiz Section */
-        .quiz-section {
-            background: var(--warm-gray);
-            padding: 4rem 2rem;
-        }
-        
-        .quiz-tabs {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin-bottom: 3rem;
-            max-width: 1000px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .quiz-tab {
-            padding: 0.8rem 1.5rem;
-            background: var(--white);
-            border: 2px solid rgba(0, 0, 0, 0.1);
-            border-radius: var(--border-radius);
-            cursor: pointer;
-            transition: var(--transition);
-            font-weight: 600;
-            font-size: 0.9rem;
-            text-align: center;
-            min-width: 140px;
-        }
-        
-        .quiz-tab:hover {
-            border-color: var(--purple);
-            transform: translateY(-2px);
-        }
-        
-        .quiz-tab.active {
-            background: var(--gradient-accent);
-            color: var(--white);
-            border-color: transparent;
-        }
-        
-        .quiz-content {
-            display: none;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        
-        .quiz-content.active {
-            display: block;
-            animation: fadeIn 0.3s ease-in;
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        .quiz-intro {
-            text-align: center;
-            margin-bottom: 2rem;
-            padding: 1.5rem;
-            background: var(--white);
-            border-radius: var(--border-radius);
-            box-shadow: var(--shadow-sm);
-        }
-        
-        .quiz-intro h3 {
-            color: var(--navy);
-            margin-bottom: 0.5rem;
-            font-size: 1.2rem;
-        }
-        
-        .quiz-intro p {
-            color: var(--slate);
-            font-size: 0.95rem;
-            margin: 0;
-        }
-        
-        .quiz-questions {
-            text-align: left;
-        }
-        
-        .quiz-question {
-            background: var(--white);
-            padding: 1.5rem;
-            margin-bottom: 1.5rem;
-            border-radius: var(--border-radius);
-            box-shadow: var(--shadow-card);
-            border: 1px solid rgba(0, 0, 0, 0.04);
-            transition: var(--transition);
-        }
-        
-        .quiz-question:hover {
-            box-shadow: var(--shadow-elegant);
-            transform: translateY(-2px);
-        }
-        
-        .quiz-question p {
-            margin-bottom: 1rem;
-            font-weight: 600;
-            color: var(--navy);
-            font-size: 0.95rem;
-        }
-        
-        .quiz-question label {
-            display: block;
-            padding: 0.4rem 0;
-            cursor: pointer;
-            transition: var(--transition);
-            font-size: 0.9rem;
-        }
-        
-        .quiz-question label:hover {
-            color: var(--purple);
-        }
-        
-        .quiz-question input[type="radio"] {
-            margin-right: 0.5rem;
-        }
-        
-        .quiz-result {
-            max-width: 600px;
-            margin: 2rem auto 0;
-            padding: 2rem;
-            background: var(--white);
-            border-radius: var(--border-radius);
-            box-shadow: var(--shadow-md);
-            text-align: center;
-            display: none;
-        }
-        
-        .quiz-result.show {
-            display: block;
-            animation: slideUp 0.4s ease-out;
-        }
-        
-        @keyframes slideUp {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        /* Virtual Chalkboard Section */
-        .chalkboard-section {
-            background: linear-gradient(135deg, var(--purple) 0%, var(--navy) 100%);
-            color: var(--white);
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .chalkboard-section::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(ellipse at 30% 40%, rgba(167, 139, 250, 0.1) 0%, transparent 50%),
-                        radial-gradient(ellipse at 70% 80%, rgba(155, 158, 173, 0.1) 0%, transparent 50%);
-            pointer-events: none;
-        }
-        
-        .chalkboard-section .container {
-            position: relative;
-            z-index: 2;
-        }
-        
-        .chalkboard-section .section-title {
-            color: var(--white);
-        }
-        
-        .chalkboard-section .section-subtitle {
-            color: rgba(255, 255, 255, 0.85);
-        }
-        
-        .chalkboard-container {
-            max-width: 900px;
-            margin: 0 auto;
-        }
-        
-        .chalkboard {
-            background: linear-gradient(135deg, var(--purple) 0%, var(--graphite) 100%);
-            border: 8px solid var(--silver-dark);
-            border-radius: var(--border-radius);
-            padding: 3rem;
-            box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.3), 0 20px 40px rgba(0, 0, 0, 0.4);
-            position: relative;
-            background-image: repeating-linear-gradient(
-                0deg,
-                transparent,
-                transparent 24px,
-                rgba(255, 255, 255, 0.03) 25px,
-                rgba(255, 255, 255, 0.03) 26px
-            );
-        }
-        
-        .chalkboard::before {
-            content: '';
-            position: absolute;
-            top: -4px;
-            left: -4px;
-            right: -4px;
-            bottom: -4px;
-            background: linear-gradient(45deg, var(--silver-dark), var(--silver), var(--silver-dark));
-            border-radius: calc(var(--border-radius) + 4px);
-            z-index: -1;
-        }
-        
-        .chalkboard-header {
-            text-align: center;
-            margin-bottom: 2rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 2px solid rgba(255, 255, 255, 0.2);
-        }
-        
-        .chalkboard-header h3 {
-            color: var(--gold);
-            font-family: 'Playfair Display', serif;
-            font-size: 2rem;
-            margin-bottom: 0.5rem;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-        }
-        
-        .chalkboard-header p {
-            color: rgba(255, 255, 255, 0.8);
-            font-style: italic;
-        }
-        
-        .story-form {
-            background: rgba(0, 0, 0, 0.2);
-            padding: 2rem;
-            border-radius: var(--border-radius);
-            margin-bottom: 3rem;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        
-        .story-form input, .story-form textarea {
-            width: 100%;
-            background: rgba(255, 255, 255, 0.9);
-            border: 2px solid var(--silver);
-            border-radius: var(--border-radius-sm);
-            padding: 1rem;
-            font-size: 1rem;
-            font-family: 'Inter', sans-serif;
-            margin-bottom: 1rem;
-            color: var(--charcoal);
-        }
-        
-        .story-form input:focus, .story-form textarea:focus {
-            outline: none;
-            border-color: var(--purple-light);
-            box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.2);
-        }
-        
-        .form-actions {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-        
-        .char-count {
-            color: rgba(255, 255, 255, 0.7);
-            font-size: 0.9rem;
-        }
-        
-        .stories-display {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-            margin-top: 2rem;
-        }
-        
-        .story-note {
-            background: rgba(255, 255, 255, 0.9);
-            color: var(--charcoal);
-            padding: 1.5rem;
-            border-radius: var(--border-radius-sm);
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.8);
-            transform: rotate(-1deg);
-            transition: var(--transition);
-            border-left: 4px solid var(--purple);
-            position: relative;
-        }
-        
-        .story-note:nth-child(even) {
-            transform: rotate(1deg);
-        }
-        
-        .story-note:nth-child(3n) {
-            transform: rotate(-0.5deg);
-        }
-        
-        .story-note:hover {
-            transform: rotate(0deg) scale(1.02);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
-            z-index: 10;
-        }
-        
-        .story-note::before {
-            content: '📌';
-            position: absolute;
-            top: -8px;
-            right: 10px;
-            font-size: 1.2rem;
-            filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
-        }
-        
-        .story-content {
-            font-size: 1rem;
-            line-height: 1.6;
-            margin-bottom: 1rem;
-            font-family: 'Inter', sans-serif;
-        }
-        
-        .story-author {
-            font-style: italic;
-            color: var(--slate);
-            font-size: 0.9rem;
-            text-align: right;
-            font-family: 'Playfair Display', serif;
-        }
-        
-        /* Blog Section */
-        .blog {
-            background: linear-gradient(135deg, var(--navy) 0%, var(--graphite) 100%);
-            color: var(--white);
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .blog::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(ellipse at 30% 40%, rgba(0, 217, 255, 0.2) 0%, transparent 50%),
-                        radial-gradient(ellipse at 70% 80%, rgba(255, 0, 128, 0.15) 0%, transparent 50%);
-            pointer-events: none;
-        }
-        
-        .blog .container {
-            position: relative;
-            z-index: 2;
-        }
-        
-        .blog .section-title {
-            color: var(--white);
-        }
-        
-        .blog .section-subtitle {
-            color: rgba(255, 255, 255, 0.85);
-        }
-        
-        .blog-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-            gap: 3rem;
-            margin-top: 4rem;
-        }
-        
-        .blog-card {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(15px);
-            border-radius: var(--border-radius);
-            padding: 2.5rem;
-            transition: var(--transition-slow);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            position: relative;
-            overflow: hidden;
-            cursor: pointer;
-        }
-        
-        .blog-card:hover {
-            background: rgba(255, 255, 255, 0.2);
-            transform: translateY(-8px);
-            border-color: rgba(255, 255, 255, 0.3);
-        }
-        
-        .blog-category {
-            display: inline-block;
-            background: rgba(139, 95, 191, 0.3);
-            color: var(--purple-light);
-            padding: 0.5rem 1.2rem;
-            border-radius: 30px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 1.5rem;
-        }
-        
-        .blog-title {
-            font-size: 1.4rem;
-            color: var(--white);
-            margin-bottom: 1.5rem;
-            font-weight: 700;
-            font-family: 'Playfair Display', serif;
-            line-height: 1.3;
-        }
-        
-        .blog-preview {
-            color: rgba(255, 255, 255, 0.85);
-            line-height: 1.7;
-            margin-bottom: 2rem;
-            font-size: 1rem;
-        }
-        
-        .read-more {
-            color: var(--purple-light);
-            text-decoration: none;
-            font-weight: 600;
-            transition: var(--transition);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-        
-        .read-more:hover {
-            color: var(--white);
-            transform: translateX(5px);
-        }
-        
-        /* Contact section */
-        .contact {
-            background: var(--white);
-        }
-        
-        .contact-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 3rem;
-            margin-top: 4rem;
-        }
-        
-        .contact-card {
-            background: linear-gradient(135deg, var(--warm-gray) 0%, var(--silver-light) 100%);
-            padding: 3.5rem;
-            border-radius: var(--border-radius-lg);
-            text-align: center;
-            transition: var(--transition);
-            border: 1px solid rgba(0, 0, 0, 0.03);
-            box-shadow: var(--shadow-card);
-        }
-        
-        .contact-card:hover {
-            transform: translateY(-12px);
-            box-shadow: var(--shadow-elegant);
-            border-color: rgba(139, 95, 191, 0.08);
-        }
-        
-        .contact-icon {
-            font-size: 3rem;
-            margin-bottom: 1.5rem;
-            display: block;
-        }
-        
-        .contact-title {
-            font-size: 1.3rem;
-            color: var(--navy);
-            margin-bottom: 1rem;
-            font-family: 'Playfair Display', serif;
-            font-weight: 700;
-        }
-        
-        .contact-card a {
-            color: var(--purple);
-            text-decoration: none;
-            font-weight: 600;
-            transition: var(--transition);
-        }
-        
-        .contact-card a:hover {
-            color: var(--silver-dark);
-        }
-        
-        /* ConvertKit Form Styling */
-        #convertkit-form-container input[type="email"] {
-            width: 100%;
-            padding: 1.2rem;
-            border: 2px solid rgba(255, 255, 255, 0.2);
-            border-radius: var(--border-radius);
-            background: rgba(255, 255, 255, 0.1);
-            color: var(--white);
-            font-size: 1.1rem;
-            transition: var(--transition);
-            margin-bottom: 1rem;
-        }
-        
-        #convertkit-form-container input[type="email"]::placeholder {
-            color: rgba(255, 255, 255, 0.6);
-        }
-        
-        #convertkit-form-container input[type="email"]:focus {
-            outline: none;
-            border-color: var(--cyan);
-            background: rgba(255, 255, 255, 0.15);
-            box-shadow: 0 0 0 3px rgba(0, 217, 255, 0.2);
-        }
-        
-        #convertkit-form-container button[type="submit"] {
-            background: var(--gradient-accent);
-            color: var(--white);
-            border: none;
-            padding: 1.2rem 2.5rem;
-            border-radius: var(--border-radius);
-            font-size: 1.1rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: var(--transition);
-            width: 100%;
-        }
-        
-        #convertkit-form-container button[type="submit"]:hover {
-            transform: translateY(-2px);
-            box-shadow: var(--shadow-lg);
-        }
-        
-        /* Footer */
-        footer {
-            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
-            color: var(--white);
-            padding: 4rem 0 2rem;
-            text-align: center;
-            border-top: 3px solid var(--gold);
-            position: relative;
-        }
-        
-        footer::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 200px;
-            height: 3px;
-            background: linear-gradient(90deg, transparent, var(--gold), transparent);
-        }
-        
-        .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 3rem;
-            margin-bottom: 3rem;
-        }
-        
-        .footer-section h4 {
-            margin-bottom: 1.5rem;
-            color: var(--gold);
-            font-size: 1.3rem;
-            font-weight: 700;
-            font-family: 'Playfair Display', serif;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
-        }
-        
-        .footer-section a {
-            color: rgba(255, 255, 255, 0.8);
-            text-decoration: none;
-            transition: var(--transition);
-            display: block;
-            margin-bottom: 0.5rem;
-        }
-        
-        .footer-section a:hover {
-            color: var(--gold);
-            transform: translateX(3px);
-        }
-        
-        .social-links {
-            display: flex;
-            gap: 1rem;
-            margin-top: 1rem;
-            justify-content: center;
-        }
-        
-        .social-links a {
-            width: 40px;
-            height: 40px;
-            background: rgba(212, 175, 55, 0.1);
-            border: 1px solid var(--gold);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: var(--transition);
-            font-size: 1.2rem;
-            color: var(--gold);
-        }
-        
-        .social-links a:hover {
-            background: var(--gold);
-            color: var(--navy);
-            transform: translateY(-2px);
-            box-shadow: var(--shadow-glow);
-        }
-        
-        .footer-bottom {
-            border-top: 1px solid var(--gold);
-            padding-top: 2rem;
-            color: rgba(255, 255, 255, 0.7);
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-        }
-        
-        .footer-bottom::before {
-            content: "✦ ✦ ✦";
-            display: block;
-            color: var(--gold);
-            font-size: 1.2rem;
-            margin-bottom: 1rem;
-            letter-spacing: 1rem;
-        }
-        
-        /* Modal */
-        .modal {
-            display: none;
-            position: fixed;
-            z-index: 2000;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            overflow: auto;
-            background-color: rgba(0,0,0,0.7);
-            backdrop-filter: blur(5px);
-        }
-        
-        .modal-content {
-            background-color: var(--white);
-            margin: 5% auto;
-            padding: 3rem;
-            border: 1px solid var(--silver);
-            width: 90%;
-            max-width: 600px;
-            border-radius: var(--border-radius-lg);
-            box-shadow: var(--shadow-xl);
-            position: relative;
-        }
-        
-        .close {
-            color: var(--slate);
-            position: absolute;
-            top: 1rem;
-            right: 1.5rem;
-            font-size: 2rem;
-            font-weight: bold;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-        
-        .close:hover,
-        .close:focus {
-            color: var(--navy);
-        }
-        
-        /* Notification */
-        .notification {
-            position: fixed;
-            top: 100px;
-            right: 20px;
-            background: var(--gold);
-            color: var(--navy);
-            padding: 1rem 2rem;
-            border-radius: var(--border-radius);
-            font-weight: 600;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-            z-index: 10000;
-            font-family: 'Playfair Display', serif;
-            transform: translateX(400px);
-            transition: all 0.3s ease-out;
-        }
-        
-        .notification.show {
-            transform: translateX(0);
-        }
-        
-        .notification.error {
-            background-color: var(--magenta);
-            color: var(--white);
-        }
-        
-        .notification.info {
-            background-color: var(--cyan);
-            color: var(--navy);
-        }
-        
-        /* No JavaScript Fallback */
-        .no-js-fallback {
-            display: none;
-            padding: 1rem;
-            background: var(--warm-gray);
-            text-align: center;
-            font-style: italic;
-        }
-        
-        .no-js .no-js-fallback {
-            display: block;
-        }
-        
-        .no-js .interactive-element {
-            cursor: default;
-        }
-        
-        .no-js .quiz-section,
-        .no-js .story-form {
-            display: none;
-        }
-        
-        /* Responsive design */
-        @media (max-width: 768px) {
-            :root {
-                --header-height: 60px;
-            }
-            
-            .nav-links {
-                display: none;
-            }
-            
-            .mobile-menu {
-                display: flex;
-            }
-            
-            .about-content {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-            
-            .about-image {
-                width: 220px;
-                height: 220px;
-            }
-            
-            .books-grid,
-            .coaching-modules,
-            .blog-grid,
-            .contact-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .form-group {
-                flex-direction: column;
-            }
-            
-            .cta-buttons {
-                justify-content: center;
-            }
-            
-            .book-cover-image, .book-image-placeholder {
-                width: 160px;
-                height: 220px;
-            }
-            
-            .book-image-placeholder {
-                font-size: 2rem;
-            }
-            
-            /* Quiz mobile styles */
-            .quiz-tabs {
-                flex-direction: column;
-                align-items: center;
-                gap: 0.5rem;
-            }
-            
-            .quiz-tab {
-                width: 100%;
-                max-width: 280px;
-                padding: 1rem;
-                font-size: 0.85rem;
-            }
-            
-            .quiz-question {
-                padding: 1.2rem;
-                margin-bottom: 1.2rem;
-            }
-            
-            .quiz-question p {
-                font-size: 0.9rem;
-            }
-            
-            .quiz-question label {
-                font-size: 0.85rem;
-                padding: 0.3rem 0;
-            }
-            
-            /* Chalkboard mobile styles */
-            .chalkboard {
-                padding: 2rem 1.5rem;
-                border-width: 4px;
-            }
-            
-            .chalkboard-header h3 {
-                font-size: 1.5rem;
-            }
-            
-            .story-form {
-                padding: 1.5rem;
-            }
-            
-            .form-actions {
-                flex-direction: column;
-                align-items: stretch;
-                text-align: center;
-            }
-            
-            .btn-chalk {
-                width: 100%;
-                padding: 1rem;
-            }
-            
-            .stories-display {
-                grid-template-columns: 1fr;
-                gap: 1rem;
-            }
-            
-            .story-note {
-                transform: rotate(0deg) !important;
-                margin-bottom: 0.5rem;
-            }
-            
-            .story-note:hover {
-                transform: rotate(0deg) scale(1.01);
-            }
-            
-            section {
-                padding: 4rem 0;
-            }
-        }
-        
-        @media (max-width: 480px) {
-            body {
-                font-size: 1rem;
-            }
-            
-            .container {
-                padding: 0 1rem;
-            }
-            
-            .hero-content::before {
-                font-size: 0.8rem;
-                letter-spacing: 0.1em;
-            }
-            
-            .btn {
-                padding: 1rem 2rem;
-                font-size: 1rem;
-            }
-        }
-        
-        /* Utility classes */
-        .interactive-element {
-            cursor: pointer;
-            transition: var(--transition);
-        }
-        
-        .interactive-element:hover {
-            transform: scale(1.01);
-        }
-        
-        .tooltip {
-            position: relative;
-            display: inline-block;
-        }
-        
-        .tooltip .tooltiptext {
-            visibility: hidden;
-            width: 200px;
-            background-color: var(--navy);
-            color: var(--white);
-            text-align: center;
-            border-radius: 6px;
-            padding: 8px;
-            position: absolute;
-            z-index: 1;
-            bottom: 125%;
-            left: 50%;
-            margin-left: -100px;
-            opacity: 0;
-            transition: opacity 0.3s;
-            font-size: 0.9rem;
-        }
-        
-        .tooltip:hover .tooltiptext {
-            visibility: visible;
-            opacity: 1;
-        }
-        
-        /* Konami code rainbow effect */
-        @keyframes rainbow {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-        
-        body.rainbow-mode {
-            background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #feca57);
-            background-size: 400% 400%;
-            animation: rainbow 2s ease infinite;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Value Strategy + Corporate Positioning — Interactive Prototype</title>
+
+  <!-- Inter font + Tailwind CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        fontFamily: { sans: ["Inter","system-ui","Segoe UI","Roboto","Helvetica","Arial","sans-serif"] },
+        extend: {
+          colors: { primary:"#1e40af", accent:"#0ea5e9", emerald:"#10b981", ink:"#0f172a" },
+          borderRadius: { xl:"1rem", "2xl":"1.25rem" },
+          boxShadow: { soft:"0 6px 24px rgba(2,6,23,0.12)", glass:"0 10px 30px rgba(2,6,23,0.15)" },
+          animation:{ fadeInUp:"fadeInUp .6s ease-out both" },
+          keyframes:{ fadeInUp:{ "0%":{opacity:0,transform:"translateY(8px)"}, "100%":{opacity:1,transform:"translateY(0)"} } }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-grad: radial-gradient(1200px 600px at 15% -10%, rgba(30,64,175,.18), transparent 60%),
+                 radial-gradient(1200px 700px at 85% 110%, rgba(14,165,233,.16), transparent 60%);
+    }
+    html, body { height: 100%; margin: 0; padding: 0; }
+    body { background: var(--bg-grad), #0b1220; background-attachment: fixed; }
+    .noise { position: fixed; inset: 0; pointer-events: none; opacity: .035; mix-blend-mode: soft-light;
+      background-image: url('data:image/svg+xml;utf8,\
+      <svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">\
+      <filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2"/></filter>\
+      <rect width="100%" height="100%" filter="url(%23n)" opacity="0.5"/></svg>');
+    }
+    .slide{display:none; opacity:0; transition:opacity .32s ease; height:100%;}
+    .slide.active{display:flex; opacity:1;}
+    .glass{backdrop-filter:saturate(140%) blur(8px);
+           background:linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.06));
+           border:1px solid rgba(255,255,255,.12);}
+    .focus-visible:focus{outline:3px solid #10b981; outline-offset:2px;}
+    .btn{transition:transform .15s ease, box-shadow .2s ease;}
+    .btn:hover{transform:translateY(-1px); box-shadow:0 10px 30px rgba(2,6,23,.15);}
+    .footer-nav{position:fixed; bottom:0; left:0; right:0;}
+  </style>
 </head>
-<body class="no-js">
-    <script>document.body.classList.remove('no-js');</script>
-    
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-    
-    <div class="progress-bar" id="progressBar"></div>
-    
-    <header id="header">
-        <nav>
-            <a href="#home" class="logo">Chad T Dyar</a>
-            <ul class="nav-links">
-                <li><a href="#books">Books</a></li>
-                <li><a href="#coaching">Coaching</a></li>
-                <li><a href="#quiz-coach-type">Quiz</a></li>
-                <li><a href="#coaching-stories">Stories</a></li>
-                <li><a href="#blog">Blog</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNav">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </nav>
-        <div class="mobile-nav" id="mobileNav" aria-hidden="true">
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#books">Books</a></li>
-                <li><a href="#coaching">Coaching</a></li>
-                <li><a href="#quiz-coach-type">Quiz</a></li>
-                <li><a href="#coaching-stories">Stories</a></li>
-                <li><a href="#blog">Blog</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+<body class="font-sans text-slate-50">
+  <div class="noise"></div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 w-full">
+    <div class="glass border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+        <!-- Dots -->
+        <nav id="nav-dots" class="flex flex-wrap gap-2" aria-label="Slide navigation"></nav>
+
+        <!-- Filters -->
+        <div class="flex flex-wrap gap-2">
+          <select id="solution-filter" class="glass text-slate-100/90 px-3 py-2 text-sm rounded-xl focus-visible" title="Select solution">
+            <option value="ppm">Solution: Projects & Portfolios</option>
+            <option value="digital">Solution: Digital/IT Work Mgmt</option>
+            <option value="b2b">Solution: B2B Revenue Workflows</option>
+            <option value="ops">Solution: Enterprise Operations</option>
+          </select>
+          <select id="vertical-filter" class="glass text-slate-100/90 px-3 py-2 text-sm rounded-xl focus-visible" title="Select vertical">
+            <option value="Technology">Vertical: Technology</option>
+            <option value="Healthcare">Vertical: Healthcare</option>
+            <option value="Finance">Vertical: Finance</option>
+            <option value="Manufacturing">Vertical: Manufacturing</option>
+          </select>
+          <select id="persona-filter" class="glass text-slate-100/90 px-3 py-2 text-sm rounded-xl focus-visible" title="Select persona">
+            <option value="CIO">Persona: CIO</option>
+            <option value="CFO">Persona: CFO</option>
+            <option value="PMO">Persona: PMO Leader</option>
+            <option value="VP Ops">Persona: VP Ops</option>
+          </select>
         </div>
-    </header>
-
-    <main id="main-content">
-        <section id="home" class="hero" aria-labelledby="hero-title">
-            <div class="container">
-                <div class="hero-content">
-                    <h1 class="gradient-text" id="hero-title">Chad T Dyar</h1>
-                    <div class="hero-subtitle">Where systems meet story, and performance becomes personal.</div>
-                    <div class="hero-description">
-                        I'm an enablement leader, author, strategist, and creative systems thinker who helps leaders and organizations design transformational performance architecture.
-                    </div>
-                    <div class="cta-buttons">
-                        <a href="#about" class="btn btn-primary">Discover My Story</a>
-                        <a href="#coaching" class="btn btn-secondary">Explore Coaching</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="about" class="about fade-in" aria-labelledby="about-title">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" id="about-title">About Chad</h2>
-                    <p class="section-subtitle">Performance begins with identity. This is the story behind the systems.</p>
-                </div>
-                <div class="about-content">
-                    <div class="about-text">
-                        <p>Chad T Dyar is a multi-genre author, strategist, and creative performance coach who builds systems for becoming - becoming clearer, braver, better built.</p>
-                        <p>He's written nine books across business, theater, and children's literature, all united by a single thread: transformation through clarity. From scaling enablement programs to scripting full-length plays, his work blends structure with story to help people do the work that matters.</p>
-                        <p>He lives at the beach with his partner and their three dogs - Wick, Maya Rudolph, and Benny Hartz - where they grow things, stay healthy and fit, sing and dance often, and most of all, focus on being great dog dads. 🐾</p>
-                    </div>
-                    <div class="about-image-container">
-                        <img src="https://res.cloudinary.com/dwvn18ge3/image/upload/f_auto,q_auto:best,w_280,h_280,c_fill/v1748048037/chad-headshot_qe2rsc.jpg" 
-                             alt="Chad T Dyar – Author, Strategist & Coach" 
-                             class="about-image" 
-                             loading="lazy">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="books" class="books fade-in" aria-labelledby="books-title">
-            <div class="container">
-                <div class="section-header">
-                    <div class="playbill-label">✦ Now Playing ✦</div>
-                    <h2 class="section-title" id="books-title">Books</h2>
-                    <p class="section-subtitle">Explore the work. Multiple books, one voice: clear, bold, and built to move you forward.</p>
-                </div>
-                <div class="books-grid">
-                    <article class="book-card interactive-element" tabindex="0" itemscope itemtype="https://schema.org/Book">
-                        <img src="https://imgur.com/Cl8WbZI.jpg" alt="How to Talk to Humans Book Cover" class="book-cover-image" loading="lazy" itemprop="image">
-                        <div class="book-genre">Business Communication</div>
-                        <h3 class="book-title" itemprop="name">How to Talk to Humans</h3>
-                        <meta itemprop="author" content="Chad T Dyar">
-                        <p class="book-description" itemprop="description">Speak so people act. A leadership guide for relational, strategic communication.</p>
-                        <a href="https://www.amazon.com/How-Talk-Humans-Chad-Dyar-ebook/dp/B016R8W7HM/" class="btn btn-primary" target="_blank" rel="noopener noreferrer" itemprop="url">Buy on Amazon</a>
-                    </article>
-                    
-                    <article class="book-card interactive-element" tabindex="0" itemscope itemtype="https://schema.org/Book">
-                        <img src="https://imgur.com/jlqfVxA.jpg" alt="Bring Your Best Self to Work Book Cover" class="book-cover-image" loading="lazy" itemprop="image">
-                        <div class="book-genre">Self-Development</div>
-                        <h3 class="book-title" itemprop="name">Bring Your Best Self to Work</h3>
-                        <meta itemprop="author" content="Chad T Dyar">
-                        <p class="book-description" itemprop="description">Reconnect with purpose, protect your energy, and show up in your full power.</p>
-                        <a href="https://www.amazon.com/Bring-Your-Best-Self-Work-ebook/dp/B07VPKP8LJ/" class="btn btn-primary" target="_blank" rel="noopener noreferrer" itemprop="url">Buy on Amazon</a>
-                    </article>
-                    
-                    <article class="book-card interactive-element" tabindex="0" itemscope itemtype="https://schema.org/Book">
-                        <img src="https://imgur.com/NKehWIQ.jpg" alt="The Performance Whisperer Book Cover" class="book-cover-image" loading="lazy" itemprop="image">
-                        <div class="book-genre">Coaching</div>
-                        <h3 class="book-title" itemprop="name">The Performance Whisperer</h3>
-                        <meta itemprop="author" content="Chad T Dyar">
-                        <p class="book-description" itemprop="description">Performance doesn't happen by accident. This book shows you how to build systems that coach, develop, and sustain excellence.</p>
-                        <a href="https://www.amazon.com/Performance-Whisperer-Unlocking-Potential-Those/dp/B0DHWHJ71F/" class="btn btn-primary" target="_blank" rel="noopener noreferrer" itemprop="url">Buy on Amazon</a>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="coming-soon" class="books fade-in" aria-labelledby="coming-soon-title">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" id="coming-soon-title">Coming Soon</h2>
-                    <p class="section-subtitle">Books, tools, and courses in production. Get ready for what's next.</p>
-                </div>
-                <div class="books-grid">
-                    <div class="book-card interactive-element tooltip">
-                        <div class="book-image-placeholder">📘</div>
-                        <div class="book-genre">Enablement</div>
-                        <h3 class="book-title">The Enablement Operating System</h3>
-                        <p class="book-description">A systems-first field guide to human-centered performance at scale.</p>
-                        <span class="tooltiptext">Coming Q3 2024</span>
-                    </div>
-                    <div class="book-card interactive-element tooltip">
-                        <div class="book-image-placeholder">🧠</div>
-                        <div class="book-genre">Leadership</div>
-                        <h3 class="book-title">Performance Is Personal</h3>
-                        <p class="book-description">Designing systems that serve the soul—not just the strategy.</p>
-                        <span class="tooltiptext">Coming Q4 2024</span>
-                    </div>
-                    <div class="book-card interactive-element tooltip">
-                        <div class="book-image-placeholder">🤖</div>
-                        <div class="book-genre">AI + Work</div>
-                        <h3 class="book-title">The Way I Work with AI</h3>
-                        <p class="book-description">A field guide for building systems that think with you, not for you.</p>
-                        <span class="tooltiptext">Coming 2025</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="coaching" class="coaching fade-in" aria-labelledby="coaching-title">
-            <div class="container">
-                <div class="section-header">
-                    <div class="playbill-label">✦ Featured Performance ✦</div>
-                    <h2 class="section-title" id="coaching-title">Coaching by Chad</h2>
-                    <p class="section-subtitle">Where Performance Gets Personal. This isn't a "coaching program." This is a behavior-first, outcome-driven architecture for transformation. I don't teach theory. I build systems that shift how you lead, sell, and grow.</p>
-                </div>
-                <div class="coaching-modules">
-                    <div class="module-card interactive-element">
-                        <div class="module-icon">🧠</div>
-                        <h3 class="module-title">Coaching Like a Human</h3>
-                        <p class="module-description">Reconnect. Reflect. Rebuild. A 1:1 coaching engagement focused on leaders who've lost the thread. Together, we slow down the chaos, get honest about what's not working, and build the clarity and cadence to lead from your core.</p>
-                        <ul class="module-features">
-                            <li>Weekly personal prompts + voice-integrated tools</li>
-                            <li>Custom leadership rhythm that restores you</li>
-                        </ul>
-                        <a href="#contact" class="btn btn-secondary">Start with a Consult</a>
-                    </div>
-                    
-                    <div class="module-card interactive-element">
-                        <div class="module-icon">⚡</div>
-                        <h3 class="module-title">Coaching Skill</h3>
-                        <p class="module-description">Because managers drive performance—and no one ever taught them how. Designed for frontline sales managers, this program walks you through the ACT Coaching Framework and builds a real-time coaching cadence.</p>
-                        <ul class="module-features">
-                            <li>ACT Coaching Framework (Analyze, Coach, Transform)</li>
-                            <li>Coaching dashboards + Coaching HQ access</li>
-                            <li>Real-world call reviews and role-plays</li>
-                            <li>Tools to develop people, not just manage tasks</li>
-                        </ul>
-                        <a href="#contact" class="btn btn-secondary">Learn More</a>
-                    </div>
-                    
-                    <div class="module-card interactive-element">
-                        <div class="module-icon">🎯</div>
-                        <h3 class="module-title">Coaching Performance</h3>
-                        <p class="module-description">Executive enablement for orgs ready to scale. Fractional enablement support and performance system design for high-growth SaaS companies. You'll get a GTM-aligned enablement plan and embedded coaching systems built to scale.</p>
-                        <ul class="module-features">
-                            <li>Strategic planning + team training</li>
-                            <li>Operational dashboards + embedded AI workflows</li>
-                            <li>Performance system design that scales</li>
-                            <li>Fractional enablement partnership</li>
-                        </ul>
-                        <a href="#contact" class="btn btn-secondary">Discuss Your Needs</a>
-                    </div>
-                </div>
-                
-                <div class="newsletter-form" id="newsletter">
-                    <h3>Chad's Coaching Center</h3>
-                    <p>Want insights that move people to action? I send one newsletter a week. No spam. No broetry. Just real lessons from real work—delivered in plain English, with tactics you can use immediately.</p>
-                    
-                    <div id="convertkit-form-container" data-convertkit-form-id="4dec1b3a85">
-                        <!-- ConvertKit form will load here -->
-                    </div>
-                    
-                    <form class="form-group" id="fallbackNewsletterForm" onsubmit="handleNewsletterSignup(event)">
-                        <input type="email" placeholder="Enter your email address" required aria-label="Email address for newsletter signup">
-                        <button type="submit" class="btn btn-primary">Subscribe</button>
-                    </form>
-                    
-                    <p style="font-size: 0.9rem; opacity: 0.7; margin-top: 1rem;">When you sign up, you'll get a welcome note from me (not a robot), my 3 favorite prompts for designing a performance system, and early access to new tools and blog drops. 🐕</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="quiz-coach-type" class="quiz-section fade-in" aria-labelledby="quiz-section-title">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" id="quiz-section-title">Coaching Assessment Center</h2>
-                    <p class="section-subtitle">Discover your coaching profile with these quick, insightful quizzes.</p>
-                </div>
-
-                <noscript>
-                    <div class="no-js-fallback">
-                        JavaScript is required for interactive quizzes. Please enable JavaScript to take the coaching assessments.
-                    </div>
-                </noscript>
-
-                <div class="quiz-tabs" role="tablist">
-                    <button class="quiz-tab active" onclick="showQuiz(1)" role="tab">Quiz 1: Coach Type</button>
-                    <button class="quiz-tab" onclick="showQuiz(2)" role="tab">Quiz 2: Strengths</button>
-                    <button class="quiz-tab" onclick="showQuiz(3)" role="tab">Quiz 3: Weaknesses</button>
-                    <button class="quiz-tab" onclick="showQuiz(4)" role="tab">Quiz 4: Style</button>
-                    <button class="quiz-tab" onclick="showQuiz(5)" role="tab">Quiz 5: Best Fit</button>
-                </div>
-
-                <div class="quiz-content active" id="quiz1">
-                    <div class="quiz-intro">
-                        <h3>What Kind of Coach Am I?</h3>
-                        <p>Discover your primary coaching approach and style.</p>
-                    </div>
-                    <form id="coachQuizForm1" onsubmit="calculateResult(event, 1)">
-                        <div class="quiz-questions">
-                            <div class="quiz-question">
-                                <p><strong>1. How do you approach the initial conversation with your coachee?</strong></p>
-                                <label><input type="radio" name="q1" value="A" required> A) With empathy and understanding</label>
-                                <label><input type="radio" name="q1" value="B"> B) With a focus on skill development</label>
-                                <label><input type="radio" name="q1" value="C"> C) By setting performance goals</label>
-                                <label><input type="radio" name="q1" value="D"> D) By discussing strategic objectives</label>
-                            </div>
-                            <div class="quiz-question">
-                                <p><strong>2. How do you identify your coachee's needs?</strong></p>
-                                <label><input type="radio" name="q2" value="A" required> A) By asking about their feelings and perspectives</label>
-                                <label><input type="radio" name="q2" value="B"> B) Through skill assessments</label>
-                                <label><input type="radio" name="q2" value="C"> C) By analyzing performance data</label>
-                                <label><input type="radio" name="q2" value="D"> D) By aligning with strategic goals</label>
-                            </div>
-                            <div class="quiz-question">
-                                <p><strong>3. What is your main focus during coaching sessions?</strong></p>
-                                <label><input type="radio" name="q3" value="A" required> A) Building trust and understanding</label>
-                                <label><input type="radio" name="q3" value="B"> B) Developing specific skills</label>
-                                <label><input type="radio" name="q3" value="C"> C) Improving performance</label>
-                                <label><input type="radio" name="q3" value="D"> D) Achieving strategic alignment</label>
-                            </div>
-                            <div class="quiz-question">
-                                <p><strong>4. How do you measure coaching success?</strong></p>
-                                <label><input type="radio" name="q4" value="A" required> A) By the coachee's emotional well-being</label>
-                                <label><input type="radio" name="q4" value="B"> B) By the coachee's skill improvement</label>
-                                <label><input type="radio" name="q4" value="C"> C) By the coachee's performance metrics</label>
-                                <label><input type="radio" name="q4" value="D"> D) By the coachee's alignment with strategic goals</label>
-                            </div>
-                            <div class="quiz-question">
-                                <p><strong>5. How do you set goals with your coachees?</strong></p>
-                                <label><input type="radio" name="q5" value="A" required> A) Based on their personal aspirations</label>
-                                <label><input type="radio" name="q5" value="B"> B) According to their skill needs</label>
-                                <label><input type="radio" name="q5" value="C"> C) Focused on performance metrics</label>
-                                <label><input type="radio" name="q5" value="D"> D) Aligned with strategic objectives</label>
-                            </div>
-                            <div style="text-align: center; margin-top: 2rem;">
-                                <button type="submit" class="btn btn-primary">Get My Coach Type</button>
-                            </div>
-                        </div>
-                    </form>
-                    <div class="quiz-result" id="quiz-result-1"></div>
-                </div>
-
-                <!-- Additional quiz content would go here for quizzes 2-5 -->
-                <!-- Simplified for GitHub Pages - showing just the first quiz -->
-            </div>
-        </section>
-
-        <section id="coaching-stories" class="chalkboard-section fade-in" aria-labelledby="chalkboard-title">
-            <div class="container">
-                <div class="section-header">
-                    <div class="playbill-label">✦ Backstage Stories ✦</div>
-                    <h2 class="section-title" id="chalkboard-title">Coaching Chalkboard</h2>
-                    <p class="section-subtitle">Share your coaching story, breakthrough moment, or lesson learned. This is our virtual green room where coaches connect. 🎭</p>
-                </div>
-
-                <div class="chalkboard-container">
-                    <div class="chalkboard">
-                        <div class="chalkboard-header">
-                            <h3>Share Your Story</h3>
-                            <p>What's your coaching breakthrough, challenge, or "aha!" moment?</p>
-                        </div>
-                        
-                        <noscript>
-                            <div class="no-js-fallback">
-                                JavaScript is required to post stories. Please enable JavaScript to share your coaching story.
-                            </div>
-                        </noscript>
-                        
-                        <div class="story-form">
-                            <input type="text" id="story-name" placeholder="Your name (or stay anonymous)" maxlength="50">
-                            <textarea id="story-text" placeholder="Share your coaching story..." maxlength="280" rows="4"></textarea>
-                            <div class="form-actions">
-                                <span class="char-count">280 characters remaining</span>
-                                <button type="button" onclick="addStory()" class="btn btn-chalk">Post to Board</button>
-                            </div>
-                        </div>
-                        
-                        <div class="stories-display" id="stories-display">
-                            <!-- Stories will be loaded here -->
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="blog" class="blog fade-in" aria-labelledby="blog-title" itemscope itemtype="https://schema.org/Blog">
-            <div class="container">
-                <div class="section-header">
-                    <div class="playbill-label">✦ Behind the Scenes ✦</div>
-                    <h2 class="section-title" id="blog-title">The System & The Story</h2>
-                    <p class="section-subtitle">This isn't a blog. It's a backstage pass into how I work, what I build, and what the work is teaching me. I write to make sense of what I'm seeing—and share what's actually working in the wild.</p>
-                </div>
-                <div class="blog-grid">
-                    <article class="blog-card interactive-element" itemscope itemtype="https://schema.org/BlogPosting">
-                        <div class="blog-category" itemprop="articleSection">AI & Partnership</div>
-                        <h3 class="blog-title" itemprop="headline">The Human in the Machine</h3>
-                        <meta itemprop="author" content="Chad T Dyar">
-                        <p class="blog-preview" itemprop="description">Why AI won't replace us—but bad management might. A reflection on how I use AI not as a shortcut, but as a co-architect for performance systems, coaching simulations, and book writing. It's not about prompts. It's about partnership.</p>
-                        <a href="/blog/the-human-in-the-machine.html" class="read-more" itemprop="url">Read Full Story <i class="fas fa-arrow-right"></i></a>
-                    </article>
-                    
-                    <article class="blog-card interactive-element" itemscope itemtype="https://schema.org/BlogPosting">
-                        <div class="blog-category" itemprop="articleSection">Performance</div>
-                        <h3 class="blog-title" itemprop="headline">Performance Is Personal</h3>
-                        <meta itemprop="author" content="Chad T Dyar">
-                        <p class="blog-preview" itemprop="description">Your numbers won't move until your people do. We all want better pipeline, shorter ramp, and cleaner forecasts. But the only way to get there is through behavior. Here's what I've learned about designing performance systems that actually hold.</p>
-                        <a href="/blog/performance-is-personal.html" class="read-more" itemprop="url">Read Full Story <i class="fas fa-arrow-right"></i></a>
-                    </article>
-                    
-                    <article class="blog-card interactive-element" itemscope itemtype="https://schema.org/BlogPosting">
-                        <div class="blog-category" itemprop="articleSection">Systems Design</div>
-                        <h3 class="blog-title" itemprop="headline">Systems That Serve the Soul</h3>
-                        <meta itemprop="author" content="Chad T Dyar">
-                        <p class="blog-preview" itemprop="description">If the system isn't making your life better, it's not the right system. A peek inside my own design process—from burnout to clarity—and how I use rhythm, voice, and reflection as infrastructure in the way I work now.</p>
-                        <a href="/blog/systems-that-serve-the-soul.html" class="read-more" itemprop="url">Read Full Story <i class="fas fa-arrow-right"></i></a>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="contact fade-in" aria-labelledby="contact-title">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" id="contact-title">Let's Connect</h2>
-                    <p class="section-subtitle">Whether you're ready to work together or just want to start a conversation, I'd love to hear from you.</p>
-                </div>
-                <div class="contact-grid">
-                    <div class="contact-card interactive-element">
-                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-                        <h3 class="contact-title">Email</h3>
-                        <p><a href="mailto:chadtd1@gmail.com">chadtd1@gmail.com</a></p>
-                        <p style="margin-top: 1rem; color: var(--slate); font-size: 0.9rem;">Reach me directly for consulting, coaching, or collaboration</p>
-                    </div>
-                    
-                    <div class="contact-card interactive-element">
-                        <div class="contact-icon"><i class="fas fa-share-alt"></i></div>
-                        <h3 class="contact-title">Social</h3>
-                        <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 1rem;">
-                            <a href="https://linkedin.com/in/chadtdyar" target="_blank" rel="noopener noreferrer" style="padding: 0.5rem; background: var(--gradient-accent); color: white; border-radius: 8px; text-decoration: none;">LinkedIn <i class="fab fa-linkedin"></i></a>
-                            <a href="https://www.youtube.com/@ChadTDyar" target="_blank" rel="noopener noreferrer" style="padding: 0.5rem; background: var(--gradient-accent); color: white; border-radius: 8px; text-decoration: none;">YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-card interactive-element">
-                        <div class="contact-icon"><i class="fas fa-calendar-alt"></i></div>
-                        <h3 class="contact-title">Schedule a Call</h3>
-                        <p style="margin-bottom: 1rem;">Let's discuss how we can work together</p>
-                        <a href="https://calendly.com/chadtdyar" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book a Call</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Navigation & Resources</h4>
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#books">Books</a>
-                    <a href="#coaching">Coaching</a>
-                    <a href="#coaching-stories">Stories</a>
-                    <a href="#blog">Blog</a>
-                    <a href="#contact">Contact</a>
-                    <a href="#newsletter">Newsletter</a>
-                    <a href="#contact">Speaking & Workshops</a>
-                </div>
-                
-                <div class="footer-section">
-                    <h4>Connect</h4>
-                    <div class="social-links">
-                        <a href="https://linkedin.com/in/chadtdyar" target="_blank" rel="noopener noreferrer" aria-label="Connect on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://www.youtube.com/@ChadTDyar" target="_blank" rel="noopener noreferrer" aria-label="Connect on YouTube"><i class="fab fa-youtube"></i></a>
-                        <a href="mailto:chadtd1@gmail.com" aria-label="Email Chad Dyar"><i class="fas fa-envelope"></i></a>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>© <span id="current-year">2024</span> Chad T Dyar. All rights reserved. Built with systems, story, and soul. 🐾</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Modal -->
-    <div id="modal" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal()">&times;</span>
-            <div id="modal-body"></div>
-        </div>
+      </div>
+      <div class="w-full h-1 bg-white/10">
+        <div id="progress-bar" class="h-full" style="width:11.11%;
+          background:linear-gradient(90deg,#22d3ee,#0ea5e9,#6366f1);
+          box-shadow:0 0 12px rgba(99,102,241,.35);"></div>
+      </div>
     </div>
+  </header>
 
-    <!-- Notification -->
-    <div id="notification" class="notification"></div>
+  <!-- Slides -->
+  <main id="slides-container" class="relative" style="height: calc(100vh - 110px); padding-bottom: 64px;">
 
-    <!-- Font Awesome (deferred) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlroqQ7/q7C4xK6+F7xX8w1/fQf/d5+gC9q7c1e5pD8eJ9f3l6r2o2z0/z4s2pW3o8i0V0+e3G7o2w8g==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
+    <!-- 1. Hook -->
+    <section class="slide active flex-col items-center justify-center text-center p-8
+                    bg-gradient-to-br from-primary/80 via-sky-700/70 to-accent/70">
+      <div class="max-w-5xl mx-auto space-y-6 animate-fadeInUp">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-slate-100/90 text-xs border border-white/15">
+          Corporate Positioning + Value Strategy
+        </div>
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight">
+          The Intelligent Work Management Platform
+        </h1>
+        <h2 class="text-xl md:text-2xl font-semibold text-slate-100/90">
+          Built for <span id="persona-1" class="text-white">CIO</span>s in
+          <span id="vertical-1" class="text-white">Technology</span>
+        </h2>
+        <p class="text-lg md:text-xl text-slate-100/85">
+          Unite people, data, and AI to turn strategic intent into measurable outcomes—at scale.
+        </p>
+        <div class="flex items-center justify-center gap-3">
+          <button onclick="app.goToSlide(1)" class="btn mt-1 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-ink font-semibold hover:bg-slate-100">
+            Next: Positioning
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+        <p class="text-xs text-slate-200/80">Tip: Use → and ← keys to navigate</p>
+      </div>
+    </section>
 
-    <script>
-        // Wait for DOM to be fully loaded
-        document.addEventListener('DOMContentLoaded', function() {
-            // Set current year
-            const currentYearElement = document.getElementById('current-year');
-            if (currentYearElement) {
-                currentYearElement.textContent = new Date().getFullYear();
-            }
+    <!-- 2. Corporate Positioning + Video placeholder -->
+    <section class="slide flex-col items-center justify-center text-center p-8 md:p-16">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-3xl md:text-5xl font-bold text-white mb-6" tabindex="-1">One Narrative. One System.</h2>
+          <div class="grid gap-5 text-lg text-slate-100/90 text-left">
+            <p><strong class="text-white">From positioning to execution.</strong> Strategy, portfolio, and frontline work connect under shared governance.</p>
+            <p><strong class="text-white">Human + Digital FTEs.</strong> Automations & AI co-pilots augment teams with guardrails.</p>
+            <p><strong class="text-white">Outcome-centric.</strong> Time, Cost, Security, and Productivity are the pillars of value realization.</p>
+          </div>
+        </div>
+        <!-- Video placeholder -->
+        <div class="glass rounded-2xl p-4 border border-white/10 w-full aspect-video flex items-center justify-center">
+          <div class="text-center">
+            <div class="mx-auto mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-white/10 border border-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.868v4.264a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <p class="text-sm text-slate-200/90">Short intro video lives here (60–120s)</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            // Mobile navigation with accessibility
-            const mobileMenu = document.getElementById('mobileMenu');
-            const mobileNav = document.getElementById('mobileNav');
-            
-            if (mobileMenu && mobileNav) {
-                mobileMenu.addEventListener('click', function() {
-                    const isActive = this.classList.toggle('active');
-                    mobileNav.classList.toggle('active');
-                    
-                    // Update ARIA attributes
-                    this.setAttribute('aria-expanded', isActive);
-                    mobileNav.setAttribute('aria-hidden', !isActive);
-                });
+    <!-- 3. Value Pillars -->
+    <section class="slide flex-col p-8 md:p-16 overflow-y-auto">
+      <div class="max-w-6xl mx-auto w-full">
+        <h2 class="text-3xl md:text-5xl font-bold text-white mb-8" tabindex="-1">Value Pillars</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="glass rounded-2xl p-6 shadow-glass hover:shadow-soft transition">
+            <div class="flex items-center gap-3 mb-2">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-sky-500/20 text-sky-300">⏱</span>
+              <h3 class="font-semibold text-xl text-white">Time</h3>
+            </div>
+            <p class="text-slate-200/90">Accelerate cycle times with governed workflows and AI assistance.</p>
+          </div>
+          <div class="glass rounded-2xl p-6 shadow-glass hover:shadow-soft transition">
+            <div class="flex items-center gap-3 mb-2">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-300">$</span>
+              <h3 class="font-semibold text-xl text-white">Cost</h3>
+            </div>
+            <p class="text-slate-200/90">Reduce tool sprawl and manual overhead; redeploy spend to priority work.</p>
+          </div>
+          <div class="glass rounded-2xl p-6 shadow-glass hover:shadow-soft transition">
+            <div class="flex items-center gap-3 mb-2">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-indigo-500/20 text-indigo-300">🔒</span>
+              <h3 class="font-semibold text-xl text-white">Security</h3>
+            </div>
+            <p class="text-slate-200/90">Governance, auditability, and policy controls embedded in how work flows.</p>
+          </div>
+          <div class="glass rounded-2xl p-6 shadow-glass hover:shadow-soft transition">
+            <div class="flex items-center gap-3 mb-2">
+              <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-fuchsia-500/20 text-fuchsia-300">⚡</span>
+              <h3 class="font-semibold text-xl text-white">Productivity</h3>
+            </div>
+            <p class="text-slate-200/90">Lift output per team with shared templates, playbooks, and MAP execution.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                // Close mobile nav when clicking links
-                mobileNav.querySelectorAll('a').forEach(link => {
-                    link.addEventListener('click', () => {
-                        mobileMenu.classList.remove('active');
-                        mobileNav.classList.remove('active');
-                        mobileMenu.setAttribute('aria-expanded', 'false');
-                        mobileNav.setAttribute('aria-hidden', 'true');
-                    });
-                });
-            }
+    <!-- 4. Solution Fit -->
+    <section class="slide flex-col items-center justify-center text-center p-8 md:p-16">
+      <div class="max-w-4xl mx-auto">
+        <h3 class="text-3xl md:text-5xl font-bold text-white mb-6" tabindex="-1">Solution Fit</h3>
+        <p class="text-lg md:text-xl text-slate-100/90 mb-6" id="solution-copy">
+          Align strategy to delivery across portfolios—connecting intake, prioritization, execution, and value realization in one governed system.
+        </p>
+        <p class="text-sm text-slate-300">
+          Context: <span id="context-4">Projects & Portfolios • Technology • CIO</span>
+        </p>
+      </div>
+    </section>
 
-            // Smooth scroll for anchor links
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    const targetId = this.getAttribute('href');
-                    const target = document.querySelector(targetId);
-                    if (target) {
-                        const headerOffset = 84;
-                        const elementPosition = target.getBoundingClientRect().top;
-                        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-                        
-                        window.scrollTo({
-                            top: offsetPosition,
-                            behavior: 'smooth'
-                        });
-                    }
-                });
-            });
+    <!-- 5. Proof -->
+    <section class="slide flex-col items-center p-8 md:p-16 overflow-y-auto">
+      <div class="max-w-6xl mx-auto w-full">
+        <h3 class="text-3xl md:text-5xl font-bold text-white mb-6" tabindex="-1">What Customers Achieve</h3>
+        <div class="flex flex-wrap justify-center gap-2 mb-8">
+          <button onclick="app.filterCaseStudies('All')" class="btn px-4 py-2 rounded-full glass text-slate-100/90 border border-white/10" data-filter="All">All</button>
+          <button onclick="app.filterCaseStudies('Technology')" class="btn px-4 py-2 rounded-full glass text-slate-100/90 border border-white/10" data-filter="Technology">Technology</button>
+          <button onclick="app.filterCaseStudies('Healthcare')" class="btn px-4 py-2 rounded-full glass text-slate-100/90 border border-white/10" data-filter="Healthcare">Healthcare</button>
+          <button onclick="app.filterCaseStudies('Finance')" class="btn px-4 py-2 rounded-full glass text-slate-100/90 border border-white/10" data-filter="Finance">Finance</button>
+          <button onclick="app.filterCaseStudies('Manufacturing')" class="btn px-4 py-2 rounded-full glass text-slate-100/90 border border-white/10" data-filter="Manufacturing">Manufacturing</button>
+        </div>
+        <div id="case-studies" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full"></div>
+      </div>
+    </section>
 
-            // Header scroll effect
-            const header = document.getElementById('header');
-            if (header) {
-                window.addEventListener('scroll', function() {
-                    if (window.scrollY > 50) {
-                        header.classList.add('scrolled');
-                    } else {
-                        header.classList.remove('scrolled');
-                    }
-                });
-            }
+    <!-- 6. ROI Intro -->
+    <section class="slide flex-col items-center justify-center text-center p-8">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-3xl md:text-5xl font-bold text-white mb-4" tabindex="-1">Estimate Your ROI</h2>
+        <p class="text-lg text-slate-100/90">
+          Use five drivers—<em>Productivity Gains, Admin Reduction, License Savings, Risk Avoidance,</em> and <em>Switching Costs</em>—to preview annual value for a
+          <span id="persona-6" class="text-white">CIO</span> in <span id="vertical-6" class="text-white">Technology</span> focused on
+          <span id="solution-6" class="text-white">Projects &amp; Portfolios</span>.
+        </p>
+      </div>
+    </section>
 
-            // Progress bar
-            const progressBar = document.getElementById('progressBar');
-            if (progressBar) {
-                window.addEventListener('scroll', function() {
-                    const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-                    const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-                    const scrolled = (winScroll / height) * 100;
-                    progressBar.style.width = scrolled + "%";
-                });
-            }
+    <!-- 7. ROI Inputs -->
+    <section class="slide flex-col p-8 md:p-16 overflow-y-auto">
+      <div class="max-w-6xl mx-auto w-full">
+        <h3 class="text-xl md:text-2xl font-semibold text-white mb-6" tabindex="-1">Inputs</h3>
+        <div class="grid md:grid-cols-2 gap-5 mb-8">
+          <label class="flex flex-col glass rounded-2xl p-4 border border-white/10">
+            <span class="text-sm text-slate-200 mb-2">Users impacted</span>
+            <input type="number" id="inp-users" value="400" class="px-3 py-2 rounded-lg bg-white/90 text-ink" onchange="app.calculateROI()">
+          </label>
+          <label class="flex flex-col glass rounded-2xl p-4 border border-white/10">
+            <span class="text-sm text-slate-200 mb-2">Hours saved per user / week</span>
+            <input type="number" id="inp-hours" value="0.5" step="0.1" class="px-3 py-2 rounded-lg bg-white/90 text-ink" onchange="app.calculateROI()">
+          </label>
+          <label class="flex flex-col glass rounded-2xl p-4 border border-white/10">
+            <span class="text-sm text-slate-200 mb-2">Avg. hourly rate (USD)</span>
+            <input type="number" id="inp-rate" value="70" class="px-3 py-2 rounded-lg bg-white/90 text-ink" onchange="app.calculateROI()">
+          </label>
+          <label class="flex flex-col glass rounded-2xl p-4 border border-white/10">
+            <span class="text-sm text-slate-200 mb-2">License/tooling savings / year</span>
+            <input type="number" id="inp-license" value="100000" class="px-3 py-2 rounded-lg bg-white/90 text-ink" onchange="app.calculateROI()">
+          </label>
+          <label class="flex flex-col glass rounded-2xl p-4 border border-white/10">
+            <span class="text-sm text-slate-200 mb-2">Admin hours reduced / week (total)</span>
+            <input type="number" id="inp-adminhrs" value="120" class="px-3 py-2 rounded-lg bg-white/90 text-ink" onchange="app.calculateROI()">
+          </label>
+          <label class="flex flex-col glass rounded-2xl p-4 border border-white/10">
+            <span class="text-sm text-slate-200 mb-2">Risk incidents avoided / year</span>
+            <input type="number" id="inp-incidents" value="2" class="px-3 py-2 rounded-lg bg-white/90 text-ink" onchange="app.calculateROI()">
+          </label>
+          <label class="flex flex-col glass rounded-2xl p-4 border border-white/10">
+            <span class="text-sm text-slate-200 mb-2">Avg. cost per incident</span>
+            <input type="number" id="inp-incidentcost" value="150000" class="px-3 py-2 rounded-lg bg-white/90 text-ink" onchange="app.calculateROI()">
+          </label>
+          <label class="flex flex-col glass rounded-2xl p-4 border border-white/10 md:col-span-2">
+            <span class="text-sm text-slate-200 mb-2">Switching/hidden costs (annual)</span>
+            <input type="number" id="inp-switch" value="50000" class="px-3 py-2 rounded-lg bg-white/90 text-ink" onchange="app.calculateROI()">
+          </label>
+        </div>
 
-            // Fade in animation on scroll
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="glass rounded-2xl p-6 border border-white/10">
+            <h4 class="text-lg font-semibold text-white mb-3">Preliminary estimate</h4>
+            <ul class="space-y-2 text-slate-100/90">
+              <li class="flex justify-between"><span>Productivity gains</span><span class="font-semibold" id="out-prod">$0</span></li>
+              <li class="flex justify-between"><span>Admin reduction</span><span class="font-semibold" id="out-admin">$0</span></li>
+              <li class="flex justify-between"><span>License savings</span><span class="font-semibold" id="out-license">$0</span></li>
+              <li class="flex justify-between"><span>Risk avoidance</span><span class="font-semibold" id="out-risk">$0</span></li>
+              <li class="flex justify-between"><span>Switching costs</span><span class="font-semibold" id="out-switch">-$0</span></li>
+              <li class="flex justify-between font-semibold text-lg pt-3 border-t border-white/10">
+                <span>Total annual value</span><span class="text-emerald-300" id="out-total">$0</span>
+              </li>
+            </ul>
+          </div>
 
-            const observer = new IntersectionObserver(function(entries) {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                    }
-                });
-            }, observerOptions);
+          <div class="glass rounded-2xl p-6 border border-white/10">
+            <h4 class="text-lg font-semibold text-white mb-3">ROI summary</h4>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="glass rounded-xl p-4 border border-white/10">
+                <div class="text-xs uppercase text-slate-300 mb-1">ROI Multiple</div>
+                <div class="text-2xl font-bold text-white" id="out-roi">0.0x</div>
+              </div>
+              <div class="glass rounded-xl p-4 border border-white/10">
+                <div class="text-xs uppercase text-slate-300 mb-1">Payback (months)</div>
+                <div class="text-2xl font-bold text-white" id="out-payback">0</div>
+              </div>
+            </div>
+            <p class="text-xs text-slate-300 mt-3">*Assumes platform/enablement cost of $250k/year (edit in code).</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            document.querySelectorAll('.fade-in').forEach(el => {
-                observer.observe(el);
-            });
+    <!-- 8. Value Map -->
+    <section class="slide flex-col justify-center p-8 md:p-16">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl md:text-5xl font-bold text-white mb-4" tabindex="-1">Value Map Preview</h2>
+        <p class="text-sm text-slate-300 mb-6">
+          Context: <span id="context-8">Projects & Portfolios • Technology • CIO</span>
+        </p>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="glass rounded-2xl p-6 border border-white/10"><div class="text-xs uppercase text-slate-300 mb-1">Productivity</div><div class="text-3xl font-bold text-white" id="val-prod">$0</div></div>
+          <div class="glass rounded-2xl p-6 border border-white/10"><div class="text-xs uppercase text-slate-300 mb-1">Admin Reduction</div><div class="text-3xl font-bold text-white" id="val-admin">$0</div></div>
+          <div class="glass rounded-2xl p-6 border border-white/10"><div class="text-xs uppercase text-slate-300 mb-1">License Savings</div><div class="text-3xl font-bold text-white" id="val-license">$0</div></div>
+          <div class="glass rounded-2xl p-6 border border-white/10"><div class="text-xs uppercase text-slate-300 mb-1">Risk Avoidance</div><div class="text-3xl font-bold text-white" id="val-risk">$0</div></div>
+        </div>
+      </div>
+    </section>
 
-            // Quiz functionality
-            window.showQuiz = function(quizNum) {
-                document.querySelectorAll('.quiz-tab').forEach(tab => {
-                    tab.classList.remove('active');
-                });
-                const tabs = document.querySelectorAll('.quiz-tab');
-                if (tabs[quizNum - 1]) {
-                    tabs[quizNum - 1].classList.add('active');
-                }
-                
-                if (quizNum !== 1) {
-                    showNotification('Only Quiz 1 is available in this demo version.', 'info');
-                }
-            };
+    <!-- 9. CTA -->
+    <section class="slide flex-col items-center justify-center text-center p-8 space-y-6">
+      <h3 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight" tabindex="-1">Book a 20-Minute Value Session</h3>
+      <p class="text-lg max-w-2xl text-slate-100/90">
+        We'll validate your estimate, align assumptions, and translate it into an executive value map for your program.
+      </p>
+      <a id="cta-link" href="#" target="_blank" class="btn inline-flex items-center gap-2 bg-white text-ink px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-slate-100">
+        Schedule now
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </section>
 
-            window.calculateResult = function(event, quizNum) {
-                event.preventDefault();
-                
-                const form = event.target;
-                const answers = [];
-                
-                for (let i = 1; i <= 5; i++) {
-                    const answer = form.querySelector(`input[name="q${i}"]:checked`);
-                    if (answer) {
-                        answers.push(answer.value);
-                    }
-                }
-                
-                // Count occurrences of each answer
-                const count = {};
-                answers.forEach(answer => {
-                    count[answer] = (count[answer] || 0) + 1;
-                });
-                
-                // Find the most common answer
-                let maxCount = 0;
-                let result = '';
-                for (const [key, value] of Object.entries(count)) {
-                    if (value > maxCount) {
-                        maxCount = value;
-                        result = key;
-                    }
-                }
-                
-                const results = {
-                    A: {
-                        title: "Human-Centered Coach",
-                        description: "You lead with empathy, trust, and emotional support. Your strength lies in building deep relationships and creating safe spaces for growth."
-                    },
-                    B: {
-                        title: "Skill-Focused Coach",
-                        description: "You prioritize skill development and clear instruction. You're the coach people turn to when they need to master something specific."
-                    },
-                    C: {
-                        title: "Performance-Driven Coach",
-                        description: "You focus on results and measurable outcomes. You're data-driven and goal-oriented in your approach."
-                    },
-                    D: {
-                        title: "Visionary Coach",
-                        description: "You are strategy-focused and help people see the bigger picture. You excel at connecting daily work to long-term vision."
-                    }
-                };
-                
-                const resultDiv = document.getElementById(`quiz-result-${quizNum}`);
-                if (resultDiv && results[result]) {
-                    resultDiv.innerHTML = `
-                        <h3 style="color: var(--navy); margin-bottom: 1rem;">${results[result].title}</h3>
-                        <p>${results[result].description}</p>
-                    `;
-                    resultDiv.classList.add('show');
-                    resultDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                }
-            };
+  </main>
 
-            // Chalkboard functionality with localStorage
-            const storyText = document.getElementById('story-text');
-            const charCount = document.querySelector('.char-count');
-            
-            if (storyText && charCount) {
-                storyText.addEventListener('input', function() {
-                    const remaining = 280 - this.value.length;
-                    charCount.textContent = `${remaining} characters remaining`;
-                    
-                    if (remaining < 50 && remaining >= 20) {
-                        charCount.style.color = 'var(--gold)';
-                    } else if (remaining < 20) {
-                        charCount.style.color = 'var(--magenta)';
-                    } else {
-                        charCount.style.color = 'rgba(255, 255, 255, 0.7)';
-                    }
-                });
-            }
+  <!-- Footer Nav -->
+  <div class="footer-nav z-40">
+    <div class="max-w-7xl mx-auto px-4 pb-4">
+      <div class="glass rounded-xl px-3 py-2 flex items-center justify-between border border-white/10">
+        <button id="prev-btn" class="btn inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/10 text-slate-100 hover:bg-white/15">← Prev</button>
+        <div class="text-xs text-slate-300">Use keyboard ← / → or these buttons</div>
+        <button id="next-btn" class="btn inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-400 text-ink font-semibold hover:bg-emerald-300">Next →</button>
+      </div>
+    </div>
+  </div>
 
-            // Load stories from localStorage
-            function loadStoriesFromStorage() {
-                const storiesDisplay = document.getElementById('stories-display');
-                if (!storiesDisplay) return;
+  <script>
+    const app = {
+      state: {
+        currentSlide: 0, totalSlides: 9,
+        solution: 'ppm', vertical: 'Technology', persona: 'CIO',
+        caseFilter: 'All',
+        roi: { users: 400, hours: 0.5, rate: 70, license: 100000, adminhrs: 120, incidents: 2, incidentcost: 150000, switch: 50000 },
+        sessionId: 'session_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9)
+      },
+      analytics: { track(ev, props={}) { console.log('[Analytics]', { ev, ts: new Date().toISOString(), sid: app.state.sessionId, ...props }); } },
+      caseStudies: [
+        { id: 1, company: "TechFlow", industry: "Technology", size: "4k employees", metrics: ["30% faster portfolio cycles", "20% tool consolidation", "$2.1M annual value"], quote: "Strategy and delivery finally share one pane." },
+        { id: 2, company: "CloudWave", industry: "Technology", size: "9k employees", metrics: ["40% admin hours removed", "3x roadmap visibility"], quote: "Capacity, risk, and value in real time." },
+        { id: 3, company: "MedCare Systems", industry: "Healthcare", size: "8k employees", metrics: ["50% compliance improvement", "$1.8M risk avoided"], quote: "Audit-ready workflows with zero slowdown." },
+        { id: 4, company: "HealthTech Inc", industry: "Healthcare", size: "6k employees", metrics: ["25% quality uplift", "35% faster approvals"], quote: "Clinical ops and IT aligned on outcomes." },
+        { id: 5, company: "Global Bank", industry: "Finance", size: "20k employees", metrics: ["33% faster close", "$3.2M license savings"], quote: "Consolidation without losing control." },
+        { id: 6, company: "FabriCo", industry: "Manufacturing", size: "12k employees", metrics: ["28% throughput gain", "$2.7M value"], quote: "Supply, ops, and PMO marching together." }
+      ],
+      solutionCopy: {
+        ppm: "Projects & Portfolios: connect intake, prioritization, and delivery with executive visibility and AI-assisted planning.",
+        digital: "Digital/IT Work: match demand to capacity, standardize releases, and surface risk with governed automations.",
+        b2b: "B2B Revenue Workflows: orchestrate onboarding-to-renewal with SLAs and value proof at every step.",
+        ops: "Enterprise Operations: streamline recurring processes and approvals to cut cycle time and rework."
+      },
 
-                try {
-                    const savedStories = localStorage.getItem('coachingStories');
-                    if (savedStories) {
-                        const stories = JSON.parse(savedStories);
-                        storiesDisplay.innerHTML = ''; // Clear existing stories
-                        
-                        stories.forEach(story => {
-                            const storyNote = document.createElement('div');
-                            storyNote.className = 'story-note';
-                            storyNote.innerHTML = `
-                                <div class="story-content">"${story.text}"</div>
-                                <div class="story-author">- ${story.name}</div>
-                            `;
-                            storiesDisplay.appendChild(storyNote);
-                        });
-                    } else {
-                        // Add default stories if none saved
-                        const defaultStories = [
-                            { name: 'Sarah M.', text: 'The moment I realized coaching isn\'t about having all the answers—it\'s about asking the right questions—everything changed. My team started solving problems I didn\'t even know existed.' },
-                            { name: 'Anonymous Coach', text: 'I used to think data was the enemy of creativity. Now I see metrics as a love language—a way to show my team I\'m paying attention to what matters to them.' }
-                        ];
-                        localStorage.setItem('coachingStories', JSON.stringify(defaultStories));
-                        loadStoriesFromStorage();
-                    }
-                } catch (e) {
-                    console.error('Error loading stories:', e);
-                }
-            }
+      init() {
+        this.createNavDots(); this.loadStateFromURL(); this.attachEventListeners();
+        this.updateContent(); this.calculateROI(); this.analytics.track('session_start');
+      },
 
-            // Load stories on page load
-            loadStoriesFromStorage();
+      createNavDots() {
+        const container = document.getElementById('nav-dots');
+        for (let i = 0; i < this.state.totalSlides; i++) {
+          const btn = document.createElement('button');
+          btn.className = 'px-3 h-8 inline-flex items-center justify-center rounded-full text-xs font-medium transition glass text-slate-100/90 border border-white/10 ' + (i === 0 ? 'ring-1 ring-emerald-300/40' : 'hover:bg-white/10');
+          btn.textContent = i + 1; btn.onclick = () => this.goToSlide(i); container.appendChild(btn);
+        }
+      },
 
-            window.addStory = function() {
-                const nameInput = document.getElementById('story-name');
-                const textInput = document.getElementById('story-text');
-                
-                if (!nameInput || !textInput) return;
-                
-                const name = nameInput.value.trim() || 'Anonymous Coach';
-                const text = textInput.value.trim();
-                
-                if (!text) {
-                    showNotification('Please share your coaching story!', 'error');
-                    return;
-                }
-                
-                if (text.length > 280) {
-                    showNotification('Please keep your story to 280 characters or less.', 'error');
-                    return;
-                }
-                
-                try {
-                    // Get existing stories
-                    const savedStories = localStorage.getItem('coachingStories');
-                    const stories = savedStories ? JSON.parse(savedStories) : [];
-                    
-                    // Add new story
-                    stories.unshift({ name: name, text: text, timestamp: Date.now() });
-                    
-                    // Keep only last 50 stories
-                    if (stories.length > 50) {
-                        stories.length = 50;
-                    }
-                    
-                    // Save to localStorage
-                    localStorage.setItem('coachingStories', JSON.stringify(stories));
-                    
-                    // Reload stories display
-                    loadStoriesFromStorage();
-                    
-                    // Clear form
-                    nameInput.value = '';
-                    textInput.value = '';
-                    if (charCount) {
-                        charCount.textContent = '280 characters remaining';
-                        charCount.style.color = 'rgba(255, 255, 255, 0.7)';
-                    }
-                    
-                    showNotification('Your story has been added to the board! 🎭', 'success');
-                } catch (e) {
-                    console.error('Error saving story:', e);
-                    showNotification('Failed to save story. Please try again.', 'error');
-                }
-            };
+      goToSlide(index) {
+        if (index < 0 || index >= this.state.totalSlides) return;
+        const slides = document.querySelectorAll('.slide');
+        slides[this.state.currentSlide].classList.remove('active');
+        this.state.currentSlide = index;
+        slides[this.state.currentSlide].classList.add('active');
+        const progress = ((index + 1) / this.state.totalSlides * 100);
+        document.getElementById('progress-bar').style.width = progress + '%';
+        this.updateNavDots(); this.syncStateToURL();
+        this.analytics.track('slide_view', { slideNumber: index + 1 });
+        setTimeout(() => { const heading = slides[index].querySelector('h1, h2, h3'); if (heading) { heading.setAttribute('tabindex','-1'); heading.focus(); } }, 80);
+      },
 
-            // Newsletter signup
-            window.handleNewsletterSignup = function(event) {
-                event.preventDefault();
-                const emailInput = event.target.querySelector('input[type="email"]');
-                if (!emailInput) return;
-                
-                const email = emailInput.value;
-                
-                // For GitHub Pages, we can't actually process the signup
-                // But we can show a message and redirect to ConvertKit
-                showNotification('Redirecting to signup page...', 'info');
-                
-                // Open ConvertKit form in new tab
-                setTimeout(() => {
-                    window.open('https://chad-t-dyar.ck.page/4dec1b3a85', '_blank');
-                }, 1000);
-            };
-
-            // Notification system
-            window.showNotification = function(message, type = 'success') {
-                const notification = document.getElementById('notification');
-                if (!notification) return;
-                
-                notification.textContent = message;
-                notification.className = `notification ${type} show`;
-                
-                setTimeout(() => {
-                    notification.classList.remove('show');
-                }, 3000);
-            };
-
-            // Konami Code Easter Egg
-            let konamiCode = [];
-            const konamiPattern = [38, 38, 40, 40, 37, 39, 37, 39, 66, 65];
-            
-            document.addEventListener('keydown', function(e) {
-                konamiCode.push(e.keyCode);
-                if (konamiCode.length > konamiPattern.length) {
-                    konamiCode.shift();
-                }
-                
-                if (konamiCode.toString() === konamiPattern.toString()) {
-                    document.body.classList.add('rainbow-mode');
-                    showNotification('🌈 Rainbow Mode Activated! 🌈', 'info');
-                    
-                    setTimeout(() => {
-                        document.body.classList.remove('rainbow-mode');
-                        showNotification('Rainbow Mode Deactivated', 'info');
-                    }, 5000);
-                    
-                    konamiCode = [];
-                }
-            });
-        }); // End of DOMContentLoaded
-
-        // Load ConvertKit form script (deferred)
-        window.addEventListener('load', function() {
-            const script = document.createElement('script');
-            script.src = 'https://chad-t-dyar.ck.page/4dec1b3a85/index.js';
-            script.async = true;
-            script.onload = function() {
-                // Hide fallback form if ConvertKit loads successfully
-                const fallbackForm = document.getElementById('fallbackNewsletterForm');
-                const convertKitContainer = document.getElementById('convertkit-form-container');
-                if (fallbackForm && convertKitContainer && convertKitContainer.querySelector('form')) {
-                    fallbackForm.style.display = 'none';
-                }
-            };
-            document.body.appendChild(script);
+      updateNavDots() {
+        const dots = document.querySelectorAll('#nav-dots button');
+        dots.forEach((dot, i) => {
+          dot.className = 'px-3 h-8 inline-flex items-center justify-center rounded-full text-xs font-medium transition glass text-slate-100/90 border border-white/10 ' + (i === this.state.currentSlide ? 'ring-2 ring-emerald-300/60' : 'hover:bg-white/10');
         });
-    </script>
+      },
+
+      attachEventListeners() {
+        document.getElementById('solution-filter').onchange = (e) => { this.state.solution = e.target.value; this.updateContent(); this.analytics.track('filter_change', { dimension: 'solution', value: e.target.value }); };
+        document.getElementById('vertical-filter').onchange = (e) => { this.state.vertical = e.target.value; this.updateContent(); this.analytics.track('filter_change', { dimension: 'vertical', value: e.target.value }); };
+        document.getElementById('persona-filter').onchange = (e) => { this.state.persona = e.target.value; this.updateContent(); this.analytics.track('filter_change', { dimension: 'persona', value: e.target.value }); };
+        document.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') this.goToSlide(this.state.currentSlide + 1); if (e.key === 'ArrowLeft') this.goToSlide(this.state.currentSlide - 1); if (e.key === 'Home') this.goToSlide(0); if (e.key === 'End') this.goToSlide(this.state.totalSlides - 1); });
+        document.getElementById('prev-btn').onclick = () => this.goToSlide(this.state.currentSlide - 1);
+        document.getElementById('next-btn').onclick = () => this.goToSlide(this.state.currentSlide + 1);
+      },
+
+      updateContent() {
+        ['1','6'].forEach(n => { const el = document.getElementById('persona-' + n); if (el) el.textContent = this.state.persona; });
+        ['1','6'].forEach(n => { const el = document.getElementById('vertical-' + n); if (el) el.textContent = this.state.vertical; });
+
+        const sMap = { ppm:'Projects & Portfolios', digital:'Digital/IT Work Mgmt', b2b:'B2B Revenue Workflows', ops:'Enterprise Operations' };
+        const solText = sMap[this.state.solution] || 'Solution';
+        const el2 = document.getElementById('solution-6'); if (el2) el2.textContent = solText;
+
+        const sc = document.getElementById('solution-copy'); if (sc) sc.textContent = this.solutionCopy[this.state.solution];
+        const ctx = solText + ' • ' + this.state.vertical + ' • ' + this.state.persona;
+        ['4','8'].forEach(n => { const el = document.getElementById('context-' + n); if (el) el.textContent = ctx; });
+
+        // Auto-filter proof by vertical
+        this.filterCaseStudies(this.state.vertical);
+        this.updateCTALink();
+        this.syncStateToURL();
+      },
+
+      filterCaseStudies(filter) {
+        this.state.caseFilter = filter;
+        const buttons = document.querySelectorAll('[data-filter]');
+        buttons.forEach(btn => {
+          const isActive = btn.dataset.filter === filter || (filter !== 'All' && btn.dataset.filter === filter);
+          btn.className = 'btn px-4 py-2 rounded-full glass text-slate-100/90 border border-white/10 ' + (isActive ? 'ring-2 ring-emerald-300/60' : '');
+        });
+        const filtered = filter === 'All' ? this.caseStudies : this.caseStudies.filter(cs => cs.industry === filter);
+        const container = document.getElementById('case-studies');
+        container.innerHTML = filtered.map(cs => `
+          <article class="glass rounded-2xl p-6 border border-white/10 hover:shadow-soft transition">
+            <div class="flex items-center justify-between mb-3">
+              <h4 class="text-xl font-bold text-white">${cs.company}</h4>
+              <span class="px-2 py-1 text-xs rounded-full bg-white/10 border border-white/10">${cs.industry}</span>
+            </div>
+            <p class="text-xs text-slate-300 mb-3">${cs.size}</p>
+            <ul class="space-y-1 mb-4 text-slate-100/90">
+              ${cs.metrics.map(m => `<li class="text-sm font-medium">✓ ${m}</li>`).join('')}
+            </ul>
+            <p class="italic text-sm text-slate-300">"${cs.quote}"</p>
+          </article>
+        `).join('');
+        this.analytics.track('case_study_filter', { filter });
+      },
+
+      calculateROI() {
+        const q = {
+          users: parseFloat(document.getElementById('inp-users').value) || 0,
+          hours: parseFloat(document.getElementById('inp-hours').value) || 0,
+          rate: parseFloat(document.getElementById('inp-rate').value) || 0,
+          license: parseFloat(document.getElementById('inp-license').value) || 0,
+          adminhrs: parseFloat(document.getElementById('inp-adminhrs').value) || 0,
+          incidents: parseFloat(document.getElementById('inp-incidents').value) || 0,
+          incidentcost: parseFloat(document.getElementById('inp-incidentcost').value) || 0,
+          switch: parseFloat(document.getElementById('inp-switch').value) || 0
+        };
+        // Drivers
+        const prod = q.users * q.hours * q.rate * 52;        // user efficiency
+        const admin = q.adminhrs * q.rate * 52;               // admin hour removal
+        const license = q.license;                             // consolidation
+        const risk = q.incidents * q.incidentcost;            // avoided incidents
+        const sw = q.switch;                                   // implementation/hidden cost (negative)
+
+        const total = prod + admin + license + risk - sw;
+        const fmt = (n) => '$' + Math.round(n).toLocaleString();
+
+        // Outputs
+        document.getElementById('out-prod').textContent = fmt(prod);
+        document.getElementById('out-admin').textContent = fmt(admin);
+        document.getElementById('out-license').textContent = fmt(license);
+        document.getElementById('out-risk').textContent = fmt(risk);
+        document.getElementById('out-switch').textContent = '-' + fmt(sw).replace('$','');
+        document.getElementById('out-total').textContent = fmt(total);
+
+        document.getElementById('val-prod').textContent = fmt(prod);
+        document.getElementById('val-admin').textContent = fmt(admin);
+        document.getElementById('val-license').textContent = fmt(license);
+        document.getElementById('val-risk').textContent = fmt(risk);
+
+        // ROI summary (assumed annual cost)
+        const cost = 250000;
+        const roi = cost > 0 ? total / cost : 0;
+        const paybackMonths = total > 0 ? Math.max(1, Math.round((cost / total) * 12)) : 0;
+        document.getElementById('out-roi').textContent = roi.toFixed(1) + 'x';
+        document.getElementById('out-payback').textContent = String(paybackMonths);
+
+        this.state.roi = q;
+        this.updateCTALink();
+        this.syncStateToURL();
+      },
+
+      updateCTALink() {
+        const params = new URLSearchParams({
+          solution: this.state.solution, vertical: this.state.vertical, persona: this.state.persona,
+          users: this.state.roi.users, hours: this.state.roi.hours, rate: this.state.roi.rate,
+          license: this.state.roi.license, adminhrs: this.state.roi.adminhrs,
+          incidents: this.state.roi.incidents, incidentcost: this.state.roi.incidentcost, switch: this.state.roi.switch
+        });
+        // TODO: swap for your real scheduling link
+        document.getElementById('cta-link').href = 'https://calendly.com/your-team/value-session?' + params.toString();
+      },
+
+      syncStateToURL() {
+        const p = new URLSearchParams({
+          slide: this.state.currentSlide + 1,
+          solution: this.state.solution, vertical: this.state.vertical, persona: this.state.persona,
+          users: this.state.roi.users, hours: this.state.roi.hours, rate: this.state.roi.rate,
+          license: this.state.roi.license, adminhrs: this.state.roi.adminhrs,
+          incidents: this.state.roi.incidents, incidentcost: this.state.roi.incidentcost, switch: this.state.roi.switch
+        });
+        history.replaceState(null, '', '?' + p.toString());
+      },
+
+      loadStateFromURL() {
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('slide')) this.state.currentSlide = parseInt(params.get('slide')) - 1 || 0;
+        if (params.get('solution')) this.state.solution = params.get('solution');
+        if (params.get('vertical')) this.state.vertical = params.get('vertical');
+        if (params.get('persona')) this.state.persona = params.get('persona');
+        document.getElementById('solution-filter').value = this.state.solution;
+        document.getElementById('vertical-filter').value = this.state.vertical;
+        document.getElementById('persona-filter').value = this.state.persona;
+
+        const map = {users:'inp-users', hours:'inp-hours', rate:'inp-rate', license:'inp-license',
+                     adminhrs:'inp-adminhrs', incidents:'inp-incidents', incidentcost:'inp-incidentcost', switch:'inp-switch'};
+        for (const k in map) { if (params.get(k)) { const el = document.getElementById(map[k]); if (el) el.value = params.get(k); } }
+
+        this.goToSlide(this.state.currentSlide);
+      }
+    };
+
+    // Init
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => app.init()); else app.init();
+  </script>
 </body>
-</html>="#home">Home</a></li>
-                <li><a href="#books">Books</a></li>
-                <li><a href
+</html>
